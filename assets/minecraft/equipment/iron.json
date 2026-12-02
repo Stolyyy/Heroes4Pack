@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "horse_body": [
+      {
+        "texture": "minecraft:iron"
+      }
+    ],
+    "humanoid": [
+      {
+        "texture": "smash:iron"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "smash:iron"
+      }
+    ]
+  }
+}

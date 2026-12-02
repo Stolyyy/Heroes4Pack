@@ -1,0 +1,747 @@
+{
+    "model":  {
+                  "type":  "select",
+                  "property":  "custom_model_data",
+                  "fallback":  {
+                                   "type":  "model",
+                                   "model":  "block/sponge"
+                               },
+                  "cases":  [
+                                {
+                                    "when":  "botmon_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/botmonhead"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/botmonmshead"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_head_botmonwholaughs",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/bwl"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_head_racer",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/racerhead"
+                                              }
+                                },
+                                {
+                                    "when":  "bug_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bug/hollowhelmet"
+                                              }
+                                },
+                                {
+                                    "when":  "bug_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bug/hornet_mask"
+                                              }
+                                },
+                                {
+                                    "when":  "bulk_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bulk/bulkhead"
+                                              }
+                                },
+                                {
+                                    "when":  "bulk_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bulk/abominationhead"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/cakehead"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/cakemshead"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/cryomancerhead"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/cryomancermshead"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_head_auroramancer",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/aurorahead"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_head_pyromancer",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/pyromancerhead"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_head_iceman",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/icemanhead"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_head_subzero",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/subzerohead"
+                                              }
+                                },
+                                {
+                                    "when":  "flush_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "flush/head"
+                                              }
+                                },
+                                {
+                                    "when":  "flush_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "flush/reverseflushhead"
+                                              }
+                                },
+                                {
+                                    "when":  "predditor_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "predditor/head"
+                                              }
+                                },
+                                {
+                                    "when":  "predditor_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "predditor/head"
+                                              }
+                                },
+                                {
+                                    "when":  "tinmanator_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinmanator/head"
+                                              }
+                                },
+                                {
+                                    "when":  "tinmanator_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinmanator/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gravyjones_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gravyjones/gravy"
+                                              }
+                                },
+                                {
+                                    "when":  "gravyjones_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gravyjones/gravy"
+                                              }
+                                },
+                                {
+                                    "when":  "greenhood_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "greenhood/green_hood"
+                                              }
+                                },
+                                {
+                                    "when":  "greenhood_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "greenhood/green_hood_master"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_botmon",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/botmonhead"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_bug",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bug/hollowhelmet"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_bulk",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bulk/bulkhead"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_cakemonster",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/cakehead"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_cryomancer",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/cryomancerhead"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_flush",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "flush/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_predditor",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "predditor/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_tinmanator",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinmanator/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_gravyjones",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gravyjones/gravy"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_greenhood",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "greenhood/green_hood"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_karakot",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/karakothead"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_marauder",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/marauderhead"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_pochita",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pokita/chainsaw_man"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_pug",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pug/pughead"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_punishgers",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "punishgers/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_railgunner",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/cluck"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_sgt",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "sgt/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_shoop",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shoop/shoophead"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_shorn",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_skullfire",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "skullfire/skullfirehead"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_spooderman",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/spoodermanhead"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_tinman",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/tinmanhead"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_voidcrawler",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "voidcrawler/voidcrawlerhead"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/karakothead"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/karakotmshead"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_head_ult",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/karakotheadult"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/marauderhead"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_head_jedi",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/jedihead"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/maraudermshead"
+                                              }
+                                },
+                                {
+                                    "when":  "thanos_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "thanos/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_thanos",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "thanos/head"
+                                              }
+                                },
+                                {
+                                    "when":  "redpool_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "deadpool/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_deadpool",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "deadpool/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_howdy",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "howdy/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_thor",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "thor/head"
+                                              }
+                                },
+                                {
+                                    "when":  "bort_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bort/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_bort",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bort/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_superman",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "superman/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_octavius",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "octavius/head"
+                                              }
+                                },
+                                {
+                                    "when":  "aquaman_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "aquaman/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_aquaman",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "aquaman/head"
+                                              }
+                                },
+                                {
+                                    "when":  "dio_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "dio/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_dio",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "dio/head"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_mario",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "mario/mario"
+                                              }
+                                },
+                                {
+                                    "when":  "pokita_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pokita/chainsaw_man"
+                                              }
+                                },
+                                {
+                                    "when":  "pokita_head_hell",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pokita/chainsaw_man"
+                                              }
+                                },
+                                {
+                                    "when":  "pokita_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pokita/chainsaw_man"
+                                              }
+                                },
+                                {
+                                    "when":  "pug_basher_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pug/basher"
+                                              }
+                                },
+                                {
+                                    "when":  "pug_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pug/pughead"
+                                              }
+                                },
+                                {
+                                    "when":  "pug_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pug/pugmshead"
+                                              }
+                                },
+                                {
+                                    "when":  "pug_princess_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pug/princess"
+                                              }
+                                },
+                                {
+                                    "when":  "punishgers_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "punishgers/head"
+                                              }
+                                },
+                                {
+                                    "when":  "punishgers_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "punishgers/head"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/cluck"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/soldier"
+                                              }
+                                },
+                                {
+                                    "when":  "sgt_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "sgt/head"
+                                              }
+                                },
+                                {
+                                    "when":  "sgt_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "sgt/head_ms"
+                                              }
+                                },
+                                {
+                                    "when":  "shoop_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shoop/shoophead"
+                                              }
+                                },
+                                {
+                                    "when":  "shoop_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shoop/shoopmshead"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/head"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_head2_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/head2"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_head1_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/head1"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_head0_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/head0"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/head"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_head2_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/head2"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_head1_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/head1"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_head0_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/head0"
+                                              }
+                                },
+                                {
+                                    "when":  "skullfire_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "skullfire/skullfirehead"
+                                              }
+                                },
+                                {
+                                    "when":  "skullfire_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "skullfire/skullfiremshead"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/spoodermanhead"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/vanoomhead"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_spooderbuddy_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/spider"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_spooderbuddy_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/spider"
+                                              }
+                                },
+                                {
+                                    "when":  "tinman_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/tinmanhead"
+                                              }
+                                },
+                                {
+                                    "when":  "tinman_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/tinmanmshead"
+                                              }
+                                },
+                                {
+                                    "when":  "voidcrawler_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "voidcrawler/voidcrawlerhead"
+                                              }
+                                },
+                                {
+                                    "when":  "voidcrawler_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "voidcrawler/voidcrawlermshead"
+                                              }
+                                },
+                                {
+                                    "when":  "mrmonster_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "mrmonster/monsterhead"
+                                              }
+                                },
+                                {
+                                    "when":  "mrmonster_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "mrmonster/wazokkihead"
+                                              }
+                                }
+                            ]
+              }
+}

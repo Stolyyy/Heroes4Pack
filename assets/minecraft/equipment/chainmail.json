@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "smash:chainmail"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "smash:chainmail"
+      }
+    ]
+  }
+}

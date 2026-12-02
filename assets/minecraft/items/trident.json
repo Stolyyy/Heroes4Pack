@@ -1,0 +1,42 @@
+{
+  "model": {
+    "type": "select",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:display_context",
+      "cases": [
+        {
+          "when": ["gui", "ground", "fixed"],
+          "model": { "type": "minecraft:model", "model": "minecraft:item/trident" }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:condition",
+        "property": "minecraft:using_item",
+        "on_false": { "type": "minecraft:special", "base": "minecraft:item/trident_in_hand", "model": { "type": "minecraft:trident" } },
+        "on_true": { "type": "minecraft:special", "base": "minecraft:item/trident_throwing", "model": { "type": "minecraft:trident" } }
+      }
+    },
+    "cases": [
+      {
+        "when": ["aquaman_item_default", "aquaman_item_masterskin"],
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:using_item",
+          "on_false": { "type": "minecraft:model", "model": "aquaman/trident" },
+          "on_true": { "type": "minecraft:model", "model": "aquaman/trident_throwing" }
+        }
+      },
+      {
+        "when": ["predditor_item_default", "predditor_item_masterskin"],
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:using_item",
+          "on_false": { "type": "minecraft:model", "model": "predditor/partisan" },
+          "on_true": { "type": "minecraft:model", "model": "predditor/partisan_throwing" }
+        }
+      }
+    ]
+  }
+}

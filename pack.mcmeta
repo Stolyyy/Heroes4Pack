@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "game_version": "1.21.11",
+    "pack_resolution": "64x",
+    "pack_type": 1,
+    "pack_version": "1.0",
+    "consists": "SMASH!"
+  },
+  "pack": {
+    "description": "\nSmash Hero",
+    "min_format": [75, 0],
+    "max_format": [85, 0]
+  }
+}

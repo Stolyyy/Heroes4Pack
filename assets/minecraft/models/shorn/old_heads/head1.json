@@ -1,0 +1,169 @@
+{
+    "parent":  "minecraft:block/block",
+    "textures":  {
+                     "particle":  "smash:item/head/sheep",
+                     "sheep":  "smash:item/head/sheep",
+                     "wool":  "item/shorn/wool"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      1.5,
+                                      0,
+                                      1.6
+                                  ],
+                         "to":  [
+                                    14.5,
+                                    13,
+                                    14.5
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                6,
+                                                                13,
+                                                                7,
+                                                                14
+                                                            ],
+                                                     "texture":  "#sheep"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               6,
+                                                               13,
+                                                               7,
+                                                               14
+                                                           ],
+                                                    "texture":  "#sheep"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                6,
+                                                                13,
+                                                                7,
+                                                                14
+                                                            ],
+                                                     "texture":  "#sheep"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               6,
+                                                               13,
+                                                               7,
+                                                               14
+                                                           ],
+                                                    "texture":  "#sheep"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             7,
+                                                             1,
+                                                             14,
+                                                             5
+                                                         ],
+                                                  "texture":  "#sheep"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               6,
+                                                               13,
+                                                               7,
+                                                               14
+                                                           ],
+                                                    "texture":  "#sheep"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      0,
+                                      0,
+                                      1.5
+                                  ],
+                         "to":  [
+                                    16,
+                                    11,
+                                    1.5
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                1,
+                                                                6,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#sheep"
+                                                 }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      5,
+                                      13,
+                                      5
+                                  ],
+                         "to":  [
+                                    11,
+                                    14.5,
+                                    10
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#wool"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#wool"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#wool"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#wool"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             16,
+                                                             16
+                                                         ],
+                                                  "texture":  "#wool"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#wool"
+                                                }
+                                   }
+                     }
+                 ]
+}

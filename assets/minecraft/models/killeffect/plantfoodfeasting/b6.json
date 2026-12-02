@@ -1,0 +1,1 @@
+{"textures":{"0":"item/killeffect/plantfoodfeasting_0","1":"item/killeffect/plantfoodfeasting_1","particle":"item/killeffect/plantfoodfeasting_0"},"elements":[{"from":[3.75,8,4.5],"to":[12.25,8,11.5],"shade":false,"light_emission":15,"faces":{"up":{"uv":[16,16,11.75,12.5],"texture":"#1"},"down":{"uv":[16,12.5,11.75,16],"texture":"#1"}}}]}

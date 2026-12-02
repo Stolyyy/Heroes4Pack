@@ -1,0 +1,733 @@
+{
+    "model":  {
+                  "type":  "select",
+                  "property":  "custom_model_data",
+                  "fallback":  {
+                                   "type":  "model",
+                                   "model":  "block/stone"
+                               },
+                  "cases":  [
+                                {
+                                    "when":  "botmon_botarang_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/botarang"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_botarang_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/botarang"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_botarang_botmonwholaughs",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/botarangbwl"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_botarang_racer",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/racerang"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_botbomb_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/botbomb"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_botbomb_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/botbomb"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_botmobile_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/botmobile"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_botmobile_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/botmobile"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_botmobile_racer",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/racecar"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_botmobile_beyond",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/beyondmobile"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_grapple_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/grapple"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_grapple_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/grapple"
+                                              }
+                                },
+                                {
+                                    "when":  "bug_dash_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bug/bug_dash"
+                                              }
+                                },
+                                {
+                                    "when":  "bug_dash_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bug/bug_dash"
+                                              }
+                                },
+                                {
+                                    "when":  "bug_spirit_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bug/venge"
+                                              }
+                                },
+                                {
+                                    "when":  "bug_spirit_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bug/venge"
+                                              }
+                                },
+                                {
+                                    "when":  "bulk_car_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bulk/bulkcar"
+                                              }
+                                },
+                                {
+                                    "when":  "bulk_car_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bulk/bulkcar"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_cake_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/cake"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_cake_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/cake"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_dash_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/dash"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_dash_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/dash"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_tnt_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/tnt"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_tnt_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/tnt"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_kame_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/kame"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_kame_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/kame"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_kame_ult",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/kame"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_kametrail_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/kametrail"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_kametrail_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/kametrail"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_kametrail_ult",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/kametrail"
+                                              }
+                                },
+                                {
+                                    "when":  "flush_bolt_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "flush/bolt"
+                                              }
+                                },
+                                {
+                                    "when":  "flush_bolt_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "flush/reversebolt"
+                                              }
+                                },
+                                {
+                                    "when":  "flush_punch_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "flush/punch"
+                                              }
+                                },
+                                {
+                                    "when":  "flush_punch_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "flush/reversepunch"
+                                              }
+                                },
+                                {
+                                    "when":  "predditor_spear_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "predditor/partisan"
+                                              }
+                                },
+                                {
+                                    "when":  "predditor_spear_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "predditor/partisan"
+                                              }
+                                },
+                                {
+                                    "when":  "tinmanator_bike_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinmanator/bike"
+                                              }
+                                },
+                                {
+                                    "when":  "tinmanator_bike_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinmanator/bike"
+                                              }
+                                },
+                                {
+                                    "when":  "tinmanator_fist_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinmanator/fist"
+                                              }
+                                },
+                                {
+                                    "when":  "tinmanator_fist_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinmanator/fist"
+                                              }
+                                },
+                                {
+                                    "when":  "gravyjones_cannonball_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gravyjones/cannonball"
+                                              }
+                                },
+                                {
+                                    "when":  "gravyjones_cannonball_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gravyjones/cannonball"
+                                              }
+                                },
+                                {
+                                    "when":  "gravyjones_keg_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "smash:block/tnt"
+                                              }
+                                },
+                                {
+                                    "when":  "gravyjones_keg_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "smash:block/tnt"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_ki_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/ki"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_ki_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/ki"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_ki_ult",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/kiult"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_item_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/lightsaber"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_item_jedi",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/jedisaber"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_item_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/unstablesabre"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_lightning_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/lightning"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_lightning_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/lightning"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_lightning_skinplacehold",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/lightning"
+                                              }
+                                },
+                                {
+                                    "when":  "thanos_item_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "thanos/gauntlet"
+                                              }
+                                },
+                                {
+                                    "when":  "thor_item_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "thor/mjolnir_thrown"
+                                              }
+                                },
+                                {
+                                    "when":  "aquaman_spear_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "aquaman/trident"
+                                              }
+                                },
+                                {
+                                    "when":  "dio_knife_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "dio/knife"
+                                              }
+                                },
+                                {
+                                    "when":  "dio_timesphere_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "dio/timesphere"
+                                              }
+                                },
+                                {
+                                    "when":  "pug_bite_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pug/bite"
+                                              }
+                                },
+                                {
+                                    "when":  "pug_bite_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pug/bite"
+                                              }
+                                },
+                                {
+                                    "when":  "pug_mini_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pug/pugmini"
+                                              }
+                                },
+                                {
+                                    "when":  "pug_mini_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pug/pugmini"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_clusterbuck_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/clusterbuck"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_clusterbuck_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/clusterbuck"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_item_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/railgun"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_item_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/mosin"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_rocket_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/rocket"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_rocket_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/rocket"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_satchel_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/egg"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_satchel_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/egg"
+                                              }
+                                },
+                                {
+                                    "when":  "sgt_dash_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "sgt/sgt_dash"
+                                              }
+                                },
+                                {
+                                    "when":  "sgt_dash_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "sgt/sgt_dash"
+                                              }
+                                },
+                                {
+                                    "when":  "sgt_shield_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "sgt/shield"
+                                              }
+                                },
+                                {
+                                    "when":  "sgt_shield_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "sgt/ms_shield"
+                                              }
+                                },
+                                {
+                                    "when":  "shoop_laser_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shoop/laser"
+                                              }
+                                },
+                                {
+                                    "when":  "shoop_laser_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shoop/laser"
+                                              }
+                                },
+                                {
+                                    "when":  "shoop_rtl_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shoop/rtl"
+                                              }
+                                },
+                                {
+                                    "when":  "shoop_rtl_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shoop/rtl"
+                                              }
+                                },
+                                {
+                                    "when":  "shoop_ult_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shoop/shoopult"
+                                              }
+                                },
+                                {
+                                    "when":  "shoop_ult_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shoop/shoopult"
+                                              }
+                                },
+                                {
+                                    "when":  "redpool_knife_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "deadpool/knife"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_ball_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/ball"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_ball_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/ball"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_countsheep_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/countsheep"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_countsheep_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/countsheep"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_cushion_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/cushion"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_cushion_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/cushion"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_football_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/football"
+                                              }
+                                },
+                                {
+                                    "when":  "shorn_football_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shorn/football"
+                                              }
+                                },
+                                {
+                                    "when":  "skullfire_grenade_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "skullfire/grenade"
+                                              }
+                                },
+                                {
+                                    "when":  "skullfire_grenade_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "skullfire/grenade"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_dash_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/spooder_dash"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_dash_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/spooder_dash"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_web_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/web"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_web_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/web"
+                                              }
+                                },
+                                {
+                                    "when":  "tinman_laser_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/tinblast"
+                                              }
+                                },
+                                {
+                                    "when":  "tinman_laser_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/tinblast"
+                                              }
+                                },
+                                {
+                                    "when":  "tinman_overload_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/overload"
+                                              }
+                                },
+                                {
+                                    "when":  "tinman_overload_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/overload"
+                                              }
+                                },
+                                {
+                                    "when":  "tinman_punch_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/tinpunch"
+                                              }
+                                },
+                                {
+                                    "when":  "tinman_punch_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/tinpunch"
+                                              }
+                                },
+                                {
+                                    "when":  "voidcrawler_dash_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "voidcrawler/dash"
+                                              }
+                                },
+                                {
+                                    "when":  "voidcrawler_dash_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "voidcrawler/dash"
+                                              }
+                                }
+                            ]
+              }
+}

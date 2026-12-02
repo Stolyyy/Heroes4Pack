@@ -1,0 +1,39 @@
+{
+    "parent":  "aquaman/trident",
+    "display":  {
+                    "thirdperson_righthand":  {
+                                                  "rotation":  [
+                                                                   0,
+                                                                   -90,
+                                                                   180
+                                                               ],
+                                                  "translation":  [
+                                                                      -0.25,
+                                                                      2,
+                                                                      1.25
+                                                                  ],
+                                                  "scale":  [
+                                                                3,
+                                                                3,
+                                                                3
+                                                            ]
+                                              },
+                    "thirdperson_lefthand":  {
+                                                 "rotation":  [
+                                                                  0,
+                                                                  90,
+                                                                  180
+                                                              ],
+                                                 "translation":  [
+                                                                     -0.25,
+                                                                     2,
+                                                                     1.25
+                                                                 ],
+                                                 "scale":  [
+                                                               3,
+                                                               3,
+                                                               3
+                                                           ]
+                                             }
+                }
+}
