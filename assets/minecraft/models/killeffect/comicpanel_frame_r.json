@@ -1,0 +1,8 @@
+{
+  "textures": { "0": "item/killeffect/comicpanel_ink", "1": "item/killeffect/comicpanel_ink_side", "particle": "item/killeffect/comicpanel_ink" },
+  "elements": [
+    { "from": [15, 0, 0], "to": [16, 16, 16], "faces": { "south": {"uv":[0,0,1,16],"texture":"#0"}, "north": {"uv":[0,0,1,16],"texture":"#0"}, "east": {"uv":[0,0,16,16],"texture":"#1"}, "west": {"uv":[0,0,16,16],"texture":"#1"}, "up": {"uv":[0,0,1,16],"texture":"#1"}, "down": {"uv":[0,0,1,16],"texture":"#1"} } },
+    { "from": [8, 15, 0], "to": [15, 16, 16], "faces": { "south": {"uv":[0,0,7,1],"texture":"#0"}, "north": {"uv":[0,0,7,1],"texture":"#0"}, "east": {"uv":[0,0,16,1],"texture":"#1"}, "west": {"uv":[0,0,16,1],"texture":"#1"}, "up": {"uv":[0,0,7,16],"texture":"#1"}, "down": {"uv":[0,0,7,16],"texture":"#1"} } },
+    { "from": [8, 0, 0], "to": [15, 1, 16], "faces": { "south": {"uv":[0,0,7,1],"texture":"#0"}, "north": {"uv":[0,0,7,1],"texture":"#0"}, "east": {"uv":[0,0,16,1],"texture":"#1"}, "west": {"uv":[0,0,16,1],"texture":"#1"}, "up": {"uv":[0,0,7,16],"texture":"#1"}, "down": {"uv":[0,0,7,16],"texture":"#1"} } }
+  ]
+}

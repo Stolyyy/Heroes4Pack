@@ -1,0 +1,1 @@
+{"textures":{"0":"item/killeffect/ascendant_0","1":"item/killeffect/ascendant_1","particle":"item/killeffect/ascendant_0"},"elements":[{"from":[1,1,8],"to":[15,15,8],"shade":false,"light_emission":15,"faces":{"north":{"uv":[11,11,15.875,15.875],"texture":"#1"},"south":{"uv":[15.875,11,11,15.875],"texture":"#1"}}}]}

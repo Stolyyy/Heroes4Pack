@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "smash:beyond"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "smash:beyond"
+      }
+    ]
+  }
+}

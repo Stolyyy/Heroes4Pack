@@ -1,0 +1,1 @@
+{"textures":{"0":"minecraft:item/shardpull/shardpull_card_normal_lore","1":"minecraft:item/shardpull/shardpull_card_back","particle":"minecraft:item/shardpull/shardpull_card_normal_lore"},"elements":[{"from":[0,0,8],"to":[16,16,8],"faces":{"south":{"uv":[0,0,16,16],"texture":"#0"},"north":{"uv":[16,0,0,16],"texture":"#1"}}}]}

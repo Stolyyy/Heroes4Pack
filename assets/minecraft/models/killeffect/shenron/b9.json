@@ -1,0 +1,1 @@
+{"textures":{"0":"item/killeffect/shenron","particle":"item/killeffect/shenron"},"elements":[{"from":[8.0903,8.0184,-5.4127],"to":[8.0903,31.495,12.142],"faces":{"east":{"uv":[16,12.0938,13.0781,16],"texture":"#0"},"west":{"uv":[13.0781,12.0938,10.1562,16],"texture":"#0"}}}]}

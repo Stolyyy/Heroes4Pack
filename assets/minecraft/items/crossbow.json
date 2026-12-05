@@ -1,0 +1,146 @@
+{
+    "model":  {
+                  "property":  "custom_model_data",
+                  "fallback":  {
+                                   "on_true":  {
+                                                   "entries":  [
+                                                                   {
+                                                                       "model":  {
+                                                                                     "model":  "minecraft:item/crossbow_pulling_1",
+                                                                                     "type":  "model"
+                                                                                 },
+                                                                       "threshold":  0.58
+                                                                   },
+                                                                   {
+                                                                       "model":  {
+                                                                                     "model":  "minecraft:item/crossbow_pulling_2",
+                                                                                     "type":  "model"
+                                                                                 },
+                                                                       "threshold":  1
+                                                                   }
+                                                               ],
+                                                   "property":  "crossbow/pull",
+                                                   "fallback":  {
+                                                                    "model":  "minecraft:item/crossbow_pulling_0",
+                                                                    "type":  "model"
+                                                                },
+                                                   "type":  "range_dispatch"
+                                               },
+                                   "property":  "using_item",
+                                   "on_false":  {
+                                                    "property":  "charge_type",
+                                                    "fallback":  {
+                                                                     "model":  "minecraft:item/crossbow",
+                                                                     "type":  "model"
+                                                                 },
+                                                    "cases":  [
+                                                                  {
+                                                                      "model":  {
+                                                                                    "model":  "minecraft:item/crossbow_arrow",
+                                                                                    "type":  "model"
+                                                                                },
+                                                                      "when":  "arrow"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "model":  "minecraft:item/crossbow_firework",
+                                                                                    "type":  "model"
+                                                                                },
+                                                                      "when":  "rocket"
+                                                                  }
+                                                              ],
+                                                    "type":  "select"
+                                                },
+                                   "type":  "condition"
+                               },
+                  "cases":  [
+                                {
+                                    "model":  {
+                                                  "on_true":  {
+                                                                  "entries":  [
+                                                                                  {
+                                                                                      "model":  {
+                                                                                                    "model":  "minecraft:crossbone/autoloader_crossbow_pulling_1",
+                                                                                                    "type":  "model"
+                                                                                                },
+                                                                                      "threshold":  0.143
+                                                                                  },
+                                                                                  {
+                                                                                      "model":  {
+                                                                                                    "model":  "minecraft:crossbone/autoloader_crossbow_pulling_2",
+                                                                                                    "type":  "model"
+                                                                                                },
+                                                                                      "threshold":  0.286
+                                                                                  },
+                                                                                  {
+                                                                                      "model":  {
+                                                                                                    "model":  "minecraft:crossbone/autoloader_crossbow_pulling_3",
+                                                                                                    "type":  "model"
+                                                                                                },
+                                                                                      "threshold":  0.429
+                                                                                  },
+                                                                                  {
+                                                                                      "model":  {
+                                                                                                    "model":  "minecraft:crossbone/autoloader_crossbow_pulling_4",
+                                                                                                    "type":  "model"
+                                                                                                },
+                                                                                      "threshold":  0.571
+                                                                                  },
+                                                                                  {
+                                                                                      "model":  {
+                                                                                                    "model":  "minecraft:crossbone/autoloader_crossbow_pulling_5",
+                                                                                                    "type":  "model"
+                                                                                                },
+                                                                                      "threshold":  0.714
+                                                                                  },
+                                                                                  {
+                                                                                      "model":  {
+                                                                                                    "model":  "minecraft:crossbone/autoloader_crossbow_pulling_6",
+                                                                                                    "type":  "model"
+                                                                                                },
+                                                                                      "threshold":  0.857
+                                                                                  }
+                                                                              ],
+                                                                  "property":  "crossbow/pull",
+                                                                  "fallback":  {
+                                                                                   "model":  "minecraft:crossbone/autoloader_crossbow_pulling_0",
+                                                                                   "type":  "model"
+                                                                               },
+                                                                  "type":  "range_dispatch"
+                                                              },
+                                                  "property":  "using_item",
+                                                  "on_false":  {
+                                                                   "property":  "charge_type",
+                                                                   "fallback":  {
+                                                                                    "model":  "minecraft:crossbone/autoloader_crossbow",
+                                                                                    "type":  "model"
+                                                                                },
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "model":  {
+                                                                                                   "model":  "minecraft:crossbone/autoloader_crossbow_arrow",
+                                                                                                   "type":  "model"
+                                                                                               },
+                                                                                     "when":  "arrow"
+                                                                                 },
+                                                                                 {
+                                                                                     "model":  {
+                                                                                                   "model":  "minecraft:crossbone/autoloader_crossbow_firework",
+                                                                                                   "type":  "model"
+                                                                                               },
+                                                                                     "when":  "rocket"
+                                                                                 }
+                                                                             ],
+                                                                   "type":  "select"
+                                                               },
+                                                  "type":  "condition"
+                                              },
+                                    "when":  [
+                                                 "crossbone_item_default",
+                                                 "crossbone_item_masterskin"
+                                             ]
+                                }
+                            ],
+                  "type":  "select"
+              }
+}

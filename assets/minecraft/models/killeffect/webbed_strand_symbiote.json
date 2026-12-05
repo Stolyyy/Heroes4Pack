@@ -1,0 +1,1 @@
+{"textures":{"0":"minecraft:item/killeffect/webbed_strand_symbiote","particle":"minecraft:item/killeffect/webbed_strand_symbiote"},"elements":[{"from":[7.5,0,7.5],"to":[8.5,16,8.5],"faces":{"north":{"texture":"#0"},"south":{"texture":"#0"},"east":{"texture":"#0"},"west":{"texture":"#0"},"up":{"texture":"#0"},"down":{"texture":"#0"}}}]}

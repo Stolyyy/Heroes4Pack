@@ -1,243 +1,243 @@
 {
-  "model": {
-    "type": "select",
-    "property": "custom_model_data",
-    "fallback": {
-      "type": "model",
-      "model": "item/paper"
-    },
-    "cases": [
-      {
-        "when": "gui_charms_dashmaster",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/dashmaster"
-        }
-      },
-      {
-        "when": "gui_charms_grubsong",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/grubsong"
-        }
-      },
-      {
-        "when": "gui_charms_heavy-blow",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/heavy_blow"
-        }
-      },
-      {
-        "when": "gui_charms_kingsoul",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/kingsoul"
-        }
-      },
-      {
-        "when": "gui_charms_mark-of-pride",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/mark_of_pride"
-        }
-      },
-      {
-        "when": "gui_charms_nail-master",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/nailmasters_glory"
-        }
-      },
-      {
-        "when": "gui_charms_notch-free",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/charm_notch"
-        }
-      },
-      {
-        "when": "gui_charms_notch-used",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/charm"
-        }
-      },
-      {
-        "when": "gui_charms_quick-slash",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/quick_slash"
-        }
-      },
-      {
-        "when": "gui_charms_reset",
-        "model": {
-          "type": "model",
-          "model": "gui/refresh"
-        }
-      },
-      {
-        "when": "gui_charms_shaman-stone",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/shaman_stone"
-        }
-      },
-      {
-        "when": "gui_charms_sharp-shadow",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/sharp_shadow"
-        }
-      },
-      {
-        "when": "gui_charms_soul-eater",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/soul_eater"
-        }
-      },
-      {
-        "when": "gui_charms_soul-twister",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/spell_twister"
-        }
-      },
-      {
-        "when": "gui_charms_sprintmaster",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/sprintmaster"
-        }
-      },
-      {
-        "when": "gui_charms_steady-body",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/steady_body"
-        }
-      },
-      {
-        "when": "gui_charms_strength",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/unbreakable_strength"
-        }
-      },
-      {
-        "when": "gui_charms_weaversong",
-        "model": {
-          "type": "model",
-          "model": "gui/charms/weaversong"
-        }
-      },
-      {
-        "when": "gui_customgame_add-bot",
-        "model": {
-          "type": "model",
-          "model": "gui/plus_color"
-        }
-      },
-      {
-        "when": "gui_customgame_balance",
-        "model": {
-          "type": "model",
-          "model": "gui/refresh"
-        }
-      },
-      {
-        "when": "gui_customgame_settings",
-        "model": {
-          "type": "model",
-          "model": "gui/settings"
-        }
-      },
-      {
-        "when": "gui_customgame_start",
-        "model": {
-          "type": "model",
-          "model": "gui/check_color"
-        }
-      },
-      {
-        "when": "gui_general_close",
-        "model": {
-          "type": "model",
-          "model": "gui/close_color"
-        }
-      },
-      {
-        "when": "gui_general_confirm",
-        "model": {
-          "type": "model",
-          "model": "gui/check_color"
-        }
-      },
-      {
-        "when": "gui_general_confirm-disabled",
-        "model": {
-          "type": "model",
-          "model": "gui/check"
-        }
-      },
-      {
-        "when": "gui_heroes_locked",
-        "model": {
-          "type": "model",
-          "model": "gui/lock_closed"
-        }
-      },
-      {
-        "when": "gui_maps_filter",
-        "model": {
-          "type": "model",
-          "model": "gui/search"
-        }
-      },
-      {
-        "when": "gui_navigation_back",
-        "model": {
-          "type": "model",
-          "model": "gui/arrow_up"
-        }
-      },
-      {
-        "when": "gui_navigation_next",
-        "model": {
-          "type": "model",
-          "model": "gui/arrow_right"
-        }
-      },
-      {
-        "when": "gui_navigation_prev",
-        "model": {
-          "type": "model",
-          "model": "gui/arrow_left"
-        }
-      },
-      {
-        "when": "gui_player_reset-hero",
-        "model": {
-          "type": "model",
-          "model": "gui/refresh"
-        }
-      },
-      {
-        "when": "gui_settings_random-off",
-        "model": {
-          "type": "model",
-          "model": "gui/question"
-        }
-      },
-      {
-        "when": "gui_settings_random-on",
-        "model": {
-          "type": "model",
-          "model": "gui/question_color"
-        }
-      }
-    ]
-  }
+    "model":  {
+                  "type":  "select",
+                  "property":  "custom_model_data",
+                  "fallback":  {
+                                   "type":  "model",
+                                   "model":  "item/paper"
+                               },
+                  "cases":  [
+                                {
+                                    "when":  "gui_charms_dashmaster",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/dashmaster"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_grubsong",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/grubsong"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_heavy-blow",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/heavy_blow"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_kingsoul",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/kingsoul"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_mark-of-pride",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/mark_of_pride"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_nail-master",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/nailmasters_glory"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_notch-free",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/charm_notch"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_notch-used",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/charm"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_quick-slash",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/quick_slash"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_reset",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/refresh"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_shaman-stone",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/shaman_stone"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_sharp-shadow",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/sharp_shadow"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_soul-eater",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/soul_eater"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_soul-twister",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/spell_twister"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_sprintmaster",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/sprintmaster"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_steady-body",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/steady_body"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_strength",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/unbreakable_strength"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_charms_weaversong",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/charms/weaversong"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_customgame_add-bot",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/plus_color"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_customgame_balance",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/refresh"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_customgame_settings",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/settings"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_customgame_start",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/check_color"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_general_close",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/close_color"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_general_confirm",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/check_color"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_general_confirm-disabled",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/check"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_heroes_locked",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/lock_closed"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_maps_filter",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/search"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_navigation_back",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/arrow_up"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_navigation_next",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/arrow_right"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_navigation_prev",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/arrow_left"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_player_reset-hero",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/refresh"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_settings_random-off",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/question"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_settings_random-on",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gui/question_color"
+                                              }
+                                }
+                            ]
+              }
 }

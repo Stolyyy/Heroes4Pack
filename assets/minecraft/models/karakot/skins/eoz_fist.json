@@ -1,0 +1,4 @@
+{
+	"parent": "minecraft:karakot/karakotfist",
+	"textures": { "texture": "item/kakarot/skins/eoz/hand", "particle": "item/kakarot/skins/eoz/hand" }
+}

@@ -1,0 +1,1 @@
+{"textures":{"0":"item/killeffect/springbloom_0","1":"item/killeffect/springbloom_1","particle":"item/killeffect/springbloom_0"},"elements":[{"from":[8,7.975,1],"to":[18,8.025,15],"shade":false,"light_emission":15,"faces":{"up":{"uv":[3.5,7.5,0,5],"texture":"#1","rotation":90},"down":{"uv":[7,5,3.5,7.5],"texture":"#1","rotation":270}}}]}

@@ -1,0 +1,7 @@
+{
+  "textures": { "0": "item/killeffect/monsterdoor_lamp_on", "particle": "item/killeffect/monsterdoor_lamp_on" },
+  "elements": [
+    { "from": [7, 21.2, 7.2], "to": [9, 22.6, 8.8], "faces": { "north": {"uv": [0, 0, 2, 1], "texture": "#0"}, "south": {"uv": [0, 0, 2, 1], "texture": "#0"}, "east": {"uv": [0, 0, 2, 1], "texture": "#0"}, "west": {"uv": [0, 0, 2, 1], "texture": "#0"}, "up": {"uv": [0, 0, 2, 2], "texture": "#0"}, "down": {"uv": [0, 0, 2, 2], "texture": "#0"} } },
+    { "from": [6.6, 21.2, 7], "to": [9.4, 21.5, 9], "faces": { "north": {"uv": [0, 0, 3, 0], "texture": "#0"}, "south": {"uv": [0, 0, 3, 0], "texture": "#0"}, "east": {"uv": [0, 0, 2, 0], "texture": "#0"}, "west": {"uv": [0, 0, 2, 0], "texture": "#0"}, "up": {"uv": [0, 0, 3, 2], "texture": "#0"}, "down": {"uv": [0, 0, 3, 2], "texture": "#0"} } }
+  ]
+}

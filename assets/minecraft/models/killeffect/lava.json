@@ -1,0 +1,14 @@
+{
+  "textures": {"lava": "block/lava_still", "particle": "block/lava_still"},
+  "elements": [
+    {
+      "from": [0, 8, 0],
+      "to": [16, 8, 16],
+      "shade": false,
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#lava"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#lava"}
+      }
+    }
+  ]
+}

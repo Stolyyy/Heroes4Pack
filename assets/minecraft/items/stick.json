@@ -246,20 +246,6 @@
                                               }
                                 },
                                 {
-                                    "when":  "cryomancer_item_iceman",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/icefist"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_subzero",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/iceaxe"
-                                              }
-                                },
-                                {
                                     "when":  "cryomancer_secondary_notready",
                                     "model":  {
                                                   "type":  "model",
@@ -327,6 +313,20 @@
                                     "model":  {
                                                   "type":  "model",
                                                   "model":  "flush/reversefist"
+                                              }
+                                },
+                                {
+                                    "when":  "flush_item_zoomer flush/skins/black_fist",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  ""
+                                              }
+                                },
+                                {
+                                    "when":  "flush_item_black_flush",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "flush/skins/black_fist"
                                               }
                                 },
                                 {
@@ -1305,10 +1305,507 @@
                                               }
                                 },
                                 {
-                                    "when":  "mrmonster_item_masterkin",
+                                    "when":  "mrmonster_item_masterskin",
                                     "model":  {
                                                   "type":  "model",
                                                   "model":  "mrmonster/wazokkifist"
+                                              }
+                                },
+                                {
+                                    "when":  "redpool_item_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "deadpool/deagle_painted"
+                                              }
+                                },
+                                {
+                                    "when":  "redpool_itemdown_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "deadpool/deagle_down_painted"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_ult_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/karakotfistms"
+                                              }
+                                },
+                                {
+                                    "when":  "botmon_item_beyond",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "botmon/skins/beyond_item"
+                                              }
+                                },
+                                {
+                                    "when":  "bulk_item_gold",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bulk/skins/gold_item"
+                                              }
+                                },
+                                {
+                                    "when":  "bulk_item_redbulk",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bulk/skins/redbulk_item"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_item_donut",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/rollingpin"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_item_rock",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/skins/rock_item"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_item_subzero",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/skins/subzero_item"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_item_aurora",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/skins/aurora_item"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_beerus",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/skins/beerus_item"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_boo",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/skins/boo_item"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_item_maul",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/skins/maul_item"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_item_opress",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/skins/opress_item"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_item_sion",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/skins/sion_item"
+                                              }
+                                },
+                                {
+                                    "when":  "marauder_item_nihlus",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "marauder/skins/nihlus_item"
+                                              }
+                                },
+                                {
+                                    "when":  "pug_item_shiba",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pug/pugfist"
+                                              }
+                                },
+                                {
+                                    "when":  "pug_item_mob_boss",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pug/skins/mob_boss_glove"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_item_pheasant",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "railgunner/skins/pheasant_item"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_grenadelauncher_pheasant",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/grenade_launcher"
+                                              }
+                                },
+                                {
+                                    "when":  "sgt_item_peasant",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "sgt/skins/peasant_item"
+                                              }
+                                },
+                                {
+                                    "when":  "sgt_item_bucks",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "sgt/skins/bucks_item"
+                                              }
+                                },
+                                {
+                                    "when":  "sgt_item_sergeant_america",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "sgt/skins/sergeant_america_item"
+                                              }
+                                },
+                                {
+                                    "when":  "sgt_item_multitasker",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "sgt/skins/multitasker_item"
+                                              }
+                                },
+                                {
+                                    "when":  "skullfire_item_terminator",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "skullfire/skins/terminator_item"
+                                              }
+                                },
+                                {
+                                    "when":  "skullfire_item_crossbones",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "skullfire/skins/crossbones_item"
+                                              }
+                                },
+                                {
+                                    "when":  "skullfire_item_crossbones_ult",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "skullfire/skins/crossbones_fire"
+                                              }
+                                },
+                                {
+                                    "when":  "skullfire_item_cleaner",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "skullfire/skins/cleaner_item"
+                                              }
+                                },
+                                {
+                                    "when":  "skullfire_item_cleaner_ult",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "skullfire/skins/cleaner_fire"
+                                              }
+                                },
+                                {
+                                    "when":  "skullfire_item_cosmic",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "skullfire/skullfiredeagle"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_item_2099",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/skins/2099_item"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_item_2099_classic",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/skins/2099_classic_item"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_item_symbiote",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/skins/symbiote_item"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_item_comic_symbiote",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/skins/comic_symbiote_item"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_item_noir",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/skins/noir_item"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_item_zombie",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/skins/zombie_item"
+                                              }
+                                },
+                                {
+                                    "when":  "spooderman_item_coornege",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "spooderman/skins/coornege_item"
+                                              }
+                                },
+                                {
+                                    "when":  "tinman_item_superior",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/tinmangun"
+                                              }
+                                },
+                                {
+                                    "when":  "tinman_item_bulkbuster_mk2",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/skins/bulkbuster_mk2_item"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_item_iceman",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/skins/iceman_item"
+                                              }
+                                },
+                                {
+                                    "when":  "bulk_item_theguy",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bulk/skins/theguy_item"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_item_redvelvet",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/skins/redvelvet_item"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_gokublack",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/karakotfist"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_ult_gokublack",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/karakotfist"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_ultrainstinct",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/karakotfist"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_ult_ultrainstinct",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/karakotfist"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_item_aquamancer",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "cryomancer/skins/aquamancer_item"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_item_thundermancer",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/skins/cryomancer_thundermancer/thunderbrand"
+                                              }
+                                },
+                                {
+                                    "when":  "voidcrawler_item_requiem",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "voidcrawler/skins/voidcrawler_requiem/requiem_of_hell"
+                                              }
+                                },
+                                {
+                                    "when":  "bug_item_voidknight",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "bug/skins/bug_voidknight/nail"
+                                              }
+                                },
+                                {
+                                    "when":  "mrmonster_item_sully",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "mrmonster/skins/mrmonster_sully/fist"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_broly",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/skins/broly_item"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_ult_broly",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/skins/broly_item"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_grenadelauncher_babychick",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/grenade_launcher"
+                                              }
+                                },
+                                {
+                                    "when":  "railgunner_item_babychick",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cluck/railgun"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_krillin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/karakotfist"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_ult_krillin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/karakotfist"
+                                              }
+                                },
+                                {
+                                    "when":  "voidcrawler_item_zombievoid",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "voidcrawler/skins/voidcrawler_zombievoid/creationsplitter"
+                                              }
+                                },
+                                {
+                                    "when":  "tinman_item_tinpatriot",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "tinman/skins/tinman_tinpatriot/gun"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_eoz",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/skins/eoz_fist"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_ult_eoz",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/skins/eoz_fist"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_bomber",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/skins/eoz_fist"
+                                              }
+                                },
+                                {
+                                    "when":  "karakot_item_ult_bomber",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "karakot/skins/eoz_fist"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_item_sakuramancer",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/skins/cryomancer_sakuramancer/mysticalspellblade"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_item_lichking",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/skins/cryomancer_lichking/awakened_lichblade"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_item_lunarfrost",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/skins/cryomancer_lunarfrost/moonlight"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_item_frostbreaker",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/skins/cryomancer_frostbreaker/frostaxe"
+                                              }
+                                },
+                                {
+                                    "when":  "shoop_item_cyborg",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "shoop/skins/cyborg_laser_item"
+                                              }
+                                },
+                                {
+                                    "when":  "voidcrawler_item_classy",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "voidcrawler/skins/voidcrawler_classy/cane"
+                                              }
+                                },
+                                {
+                                    "when":  "cakemonster_item_cookie",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cakemonster/skins/cakemonster_cookie/fist"
+                                              }
+                                },
+                                {
+                                    "when":  "cryomancer_item_elder",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "cryomancer/skins/cryomancer_elder/staff"
                                               }
                                 }
                             ]
