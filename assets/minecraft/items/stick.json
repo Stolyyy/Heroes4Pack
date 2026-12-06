@@ -316,10 +316,10 @@
                                               }
                                 },
                                 {
-                                    "when":  "flush_item_zoomer flush/skins/black_fist",
+                                    "when":  "flush_item_zoomer",
                                     "model":  {
                                                   "type":  "model",
-                                                  "model":  ""
+                                                  "model":  "flush/skins/black_fist"
                                               }
                                 },
                                 {
@@ -1806,6 +1806,132 @@
                                     "model":  {
                                                   "type":  "model",
                                                   "model":  "cryomancer/skins/cryomancer_elder/staff"
+                                              }
+                                },
+                                {
+                                    "when":  "charkole_secondary_notready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/secondary_charging"
+                                              }
+                                },
+                                {
+                                    "when":  "charkole_secondary_ready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/secondary"
+                                              }
+                                },
+                                {
+                                    "when":  "charkole_ultimate_notready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/ultimate_charging"
+                                              }
+                                },
+                                {
+                                    "when":  "charkole_ultimate_ready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/ultimate"
+                                              }
+                                },
+                                {
+                                    "when":  "crossbone_secondary_notready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/secondary_charging"
+                                              }
+                                },
+                                {
+                                    "when":  "crossbone_secondary_ready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/secondary"
+                                              }
+                                },
+                                {
+                                    "when":  "crossbone_ultimate_notready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/ultimate_charging"
+                                              }
+                                },
+                                {
+                                    "when":  "crossbone_ultimate_ready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/ultimate"
+                                              }
+                                },
+                                {
+                                    "when":  "mrmonster_secondary_notready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/secondary_charging"
+                                              }
+                                },
+                                {
+                                    "when":  "mrmonster_secondary_ready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/secondary"
+                                              }
+                                },
+                                {
+                                    "when":  "mrmonster_ultimate_notready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/ultimate_charging"
+                                              }
+                                },
+                                {
+                                    "when":  "mrmonster_ultimate_ready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/ultimate"
+                                              }
+                                },
+                                {
+                                    "when":  "sato_secondary_notready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/secondary_charging"
+                                              }
+                                },
+                                {
+                                    "when":  "sato_secondary_ready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/secondary"
+                                              }
+                                },
+                                {
+                                    "when":  "sato_ultimate_notready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/ultimate_charging"
+                                              }
+                                },
+                                {
+                                    "when":  "sato_ultimate_ready",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/ultimate"
+                                              }
+                                },
+                                {
+                                    "when":  "mrmonster_item_angry",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "mrmonster/monsterfist"
+                                              }
+                                },
+                                {
+                                    "when":  "pokita_item_transparent",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "pokita/chainsaw_transparent"
                                               }
                                 }
                             ]

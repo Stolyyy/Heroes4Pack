@@ -237,6 +237,34 @@
                                                   "type":  "model",
                                                   "model":  "gui/question_color"
                                               }
+                                },
+                                {
+                                    "when":  "gui_passive_passive",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/passive"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_passive_passive-sneak",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/passive"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_passive_passive-drop",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/passive"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_passive_passive-swap",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/passive"
+                                              }
                                 }
                             ]
               }

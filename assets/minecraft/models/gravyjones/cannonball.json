@@ -1,7 +1,7 @@
 {
     "textures":  {
-                     "particle":  "item/gravyjones/iron",
-                     "iron":  "item/gravyjones/iron"
+                     "particle":  "item/gravyjones/anvil_base",
+                     "iron":  "item/gravyjones/anvil_base"
                  },
     "elements":  [
                      {

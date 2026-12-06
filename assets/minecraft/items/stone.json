@@ -225,10 +225,10 @@
                                               }
                                 },
                                 {
-                                    "when":  "flush_bolt_zoomer flush/bolt",
+                                    "when":  "flush_bolt_zoomer",
                                     "model":  {
                                                   "type":  "model",
-                                                  "model":  ""
+                                                  "model":  "flush/bolt"
                                               }
                                 },
                                 {
@@ -253,10 +253,10 @@
                                               }
                                 },
                                 {
-                                    "when":  "flush_punch_zoomer flush/skins/black_punch",
+                                    "when":  "flush_punch_zoomer",
                                     "model":  {
                                                   "type":  "model",
-                                                  "model":  ""
+                                                  "model":  "flush/skins/black_punch"
                                               }
                                 },
                                 {
@@ -1671,6 +1671,13 @@
                                     "model":  {
                                                   "type":  "model",
                                                   "model":  "cakemonster/skins/rock_vinyl"
+                                              }
+                                },
+                                {
+                                    "when":  "universal_particlering_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/particlering"
                                               }
                                 }
                             ]

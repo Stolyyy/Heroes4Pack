@@ -120,10 +120,10 @@
                                               }
                                 },
                                 {
-                                    "when":  "flush_head_zoomer flush/skins/zoomer_head",
+                                    "when":  "flush_head_zoomer",
                                     "model":  {
                                                   "type":  "model",
-                                                  "model":  ""
+                                                  "model":  "flush/skins/zoomer_head"
                                               }
                                 },
                                 {
@@ -1314,6 +1314,27 @@
                                     "model":  {
                                                   "type":  "model",
                                                   "model":  "cryomancer/skins/cryomancer_elder/head"
+                                              }
+                                },
+                                {
+                                    "when":  "sato_head_default",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gojo/head"
+                                              }
+                                },
+                                {
+                                    "when":  "sato_head_masterskin",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "gojo/head"
+                                              }
+                                },
+                                {
+                                    "when":  "mrmonster_head_angry",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "mrmonster/monsterhead_angry"
                                               }
                                 }
                             ]
