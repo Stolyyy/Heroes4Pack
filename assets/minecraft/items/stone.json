@@ -1779,21 +1779,21 @@
         }
       },
       {
-        "when": "tinman_overload_stoom_tooper",
+        "when": "tinman_overload_stoomtooper",
         "model": {
           "type": "model",
           "model": "tinman/overload"
         }
       },
       {
-        "when": "tinman_punch_stoom_tooper",
+        "when": "tinman_punch_stoomtooper",
         "model": {
           "type": "model",
           "model": "tinman/skins/tinman_stoomtooper/punch"
         }
       },
       {
-        "when": "tinman_laser_stoom_tooper",
+        "when": "tinman_laser_stoomtooper",
         "model": {
           "type": "model",
           "model": "tinman/skins/tinman_stoomtooper/laser"

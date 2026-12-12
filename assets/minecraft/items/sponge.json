@@ -1394,13 +1394,6 @@
         }
       },
       {
-        "when": "tinman_head_stoom_tooper",
-        "model": {
-          "type": "model",
-          "model": "tinman/skins/tinman_stoomtooper/head_blue"
-        }
-      },
-      {
         "when": "tinman_head_stoomtooper",
         "model": {
           "type": "model",
@@ -1416,6 +1409,13 @@
       },
       {
         "when": "charkole_head_default",
+        "model": {
+          "type": "model",
+          "model": "charkole/head"
+        }
+      },
+      {
+        "when": "charkole_head_masterskin",
         "model": {
           "type": "model",
           "model": "charkole/head"
@@ -1440,13 +1440,6 @@
         "model": {
           "type": "model",
           "model": "cryomancer/skins/cryomancer_dieomancer/head"
-        }
-      },
-      {
-        "when": "head_sato_default",
-        "model": {
-          "type": "model",
-          "model": "gojo/head"
         }
       },
       {

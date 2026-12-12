@@ -1991,13 +1991,6 @@
         }
       },
       {
-        "when": "tinman_item_stoom_tooper",
-        "model": {
-          "type": "model",
-          "model": "tinman/skins/tinman_stoomtooper/blaster"
-        }
-      },
-      {
         "when": "tinman_item_stoomtooper",
         "model": {
           "type": "model",
