@@ -1868,6 +1868,48 @@
           "type": "model",
           "model": "voidcrawler/dash"
         }
+      },
+      {
+        "when": "sato_bloo_default",
+        "model": {
+          "type": "model",
+          "model": "sato/bloo"
+        }
+      },
+      {
+        "when": "sato_bloo_masterskin",
+        "model": {
+          "type": "model",
+          "model": "sato/bloo"
+        }
+      },
+      {
+        "when": "sato_radd_default",
+        "model": {
+          "type": "model",
+          "model": "sato/radd"
+        }
+      },
+      {
+        "when": "sato_radd_masterskin",
+        "model": {
+          "type": "model",
+          "model": "sato/radd"
+        }
+      },
+      {
+        "when": "sato_blurple_default",
+        "model": {
+          "type": "model",
+          "model": "sato/blurple"
+        }
+      },
+      {
+        "when": "sato_blurple_masterskin",
+        "model": {
+          "type": "model",
+          "model": "sato/blurple"
+        }
       }
     ]
   }
