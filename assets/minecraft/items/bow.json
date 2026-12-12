@@ -1,185 +1,221 @@
 {
-    "model":  {
-                  "type":  "select",
-                  "property":  "custom_model_data",
-                  "fallback":  {
-                                   "type":  "condition",
-                                   "property":  "using_item",
-                                   "on_false":  {
-                                                    "type":  "model",
-                                                    "model":  "item/bow"
-                                                },
-                                   "on_true":  {
-                                                   "type":  "range_dispatch",
-                                                   "property":  "use_duration",
-                                                   "scale":  0.05,
-                                                   "fallback":  {
-                                                                    "type":  "model",
-                                                                    "model":  "item/bow_pulling_0"
-                                                                },
-                                                   "entries":  [
-                                                                   {
-                                                                       "threshold":  0.65,
-                                                                       "model":  {
-                                                                                     "type":  "model",
-                                                                                     "model":  "item/bow_pulling_1"
-                                                                                 }
-                                                                   },
-                                                                   {
-                                                                       "threshold":  0.9,
-                                                                       "model":  {
-                                                                                     "type":  "model",
-                                                                                     "model":  "item/bow_pulling_2"
-                                                                                 }
-                                                                   }
-                                                               ]
-                                               }
-                               },
-                  "cases":  [
-                                {
-                                    "when":  "greenhood_item_default",
-                                    "model":  {
-                                                  "type":  "condition",
-                                                  "property":  "using_item",
-                                                  "on_false":  {
-                                                                   "type":  "model",
-                                                                   "model":  "greenhood/bow"
-                                                               },
-                                                  "on_true":  {
-                                                                  "type":  "range_dispatch",
-                                                                  "property":  "use_duration",
-                                                                  "scale":  0.05,
-                                                                  "fallback":  {
-                                                                                   "type":  "model",
-                                                                                   "model":  "greenhood/bow_pulling_0"
-                                                                               },
-                                                                  "entries":  [
-                                                                                  {
-                                                                                      "threshold":  0.65,
-                                                                                      "model":  {
-                                                                                                    "type":  "model",
-                                                                                                    "model":  "greenhood/bow_pulling_1"
-                                                                                                }
-                                                                                  },
-                                                                                  {
-                                                                                      "threshold":  0.9,
-                                                                                      "model":  {
-                                                                                                    "type":  "model",
-                                                                                                    "model":  "greenhood/bow_pulling_2"
-                                                                                                }
-                                                                                  }
-                                                                              ]
-                                                              }
-                                              }
-                                },
-                                {
-                                    "when":  "greenhood_item_masterskin",
-                                    "model":  {
-                                                  "type":  "condition",
-                                                  "property":  "using_item",
-                                                  "on_false":  {
-                                                                   "type":  "model",
-                                                                   "model":  "greenhood/bow"
-                                                               },
-                                                  "on_true":  {
-                                                                  "type":  "range_dispatch",
-                                                                  "property":  "use_duration",
-                                                                  "scale":  0.05,
-                                                                  "fallback":  {
-                                                                                   "type":  "model",
-                                                                                   "model":  "greenhood/bow_pulling_0"
-                                                                               },
-                                                                  "entries":  [
-                                                                                  {
-                                                                                      "threshold":  0.65,
-                                                                                      "model":  {
-                                                                                                    "type":  "model",
-                                                                                                    "model":  "greenhood/bow_pulling_1"
-                                                                                                }
-                                                                                  },
-                                                                                  {
-                                                                                      "threshold":  0.9,
-                                                                                      "model":  {
-                                                                                                    "type":  "model",
-                                                                                                    "model":  "greenhood/bow_pulling_2"
-                                                                                                }
-                                                                                  }
-                                                                              ]
-                                                              }
-                                              }
-                                },
-                                {
-                                    "when":  "greenhood_item_bluehood",
-                                    "model":  {
-                                                  "type":  "condition",
-                                                  "property":  "using_item",
-                                                  "on_false":  {
-                                                                   "type":  "model",
-                                                                   "model":  "greenhood/skins/bluehood_bow"
-                                                               },
-                                                  "on_true":  {
-                                                                  "type":  "range_dispatch",
-                                                                  "property":  "use_duration",
-                                                                  "scale":  0.05,
-                                                                  "fallback":  {
-                                                                                   "type":  "model",
-                                                                                   "model":  "greenhood/skins/bluehood_bow_pulling_0"
-                                                                               },
-                                                                  "entries":  [
-                                                                                  {
-                                                                                      "threshold":  0.65,
-                                                                                      "model":  {
-                                                                                                    "type":  "model",
-                                                                                                    "model":  "greenhood/skins/bluehood_bow_pulling_1"
-                                                                                                }
-                                                                                  },
-                                                                                  {
-                                                                                      "threshold":  0.9,
-                                                                                      "model":  {
-                                                                                                    "type":  "model",
-                                                                                                    "model":  "greenhood/skins/bluehood_bow_pulling_2"
-                                                                                                }
-                                                                                  }
-                                                                              ]
-                                                              }
-                                              }
-                                },
-                                {
-                                    "when":  "greenhood_item_darkarcher",
-                                    "model":  {
-                                                  "type":  "condition",
-                                                  "property":  "using_item",
-                                                  "on_false":  {
-                                                                   "type":  "model",
-                                                                   "model":  "greenhood/skins/greenhood_darkarcher/bow"
-                                                               },
-                                                  "on_true":  {
-                                                                  "type":  "range_dispatch",
-                                                                  "property":  "use_duration",
-                                                                  "scale":  0.05,
-                                                                  "fallback":  {
-                                                                                   "type":  "model",
-                                                                                   "model":  "greenhood/skins/greenhood_darkarcher/bow_pulling_0"
-                                                                               },
-                                                                  "entries":  [
-                                                                                  {
-                                                                                      "threshold":  0.65,
-                                                                                      "model":  {
-                                                                                                    "type":  "model",
-                                                                                                    "model":  "greenhood/skins/greenhood_darkarcher/bow_pulling_1"
-                                                                                                }
-                                                                                  },
-                                                                                  {
-                                                                                      "threshold":  0.9,
-                                                                                      "model":  {
-                                                                                                    "type":  "model",
-                                                                                                    "model":  "greenhood/skins/greenhood_darkarcher/bow_pulling_2"
-                                                                                                }
-                                                                                  }
-                                                                              ]
-                                                              }
-                                              }
-                                }
-                            ]
+  "model": {
+    "type": "select",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "condition",
+      "property": "using_item",
+      "on_false": {
+        "type": "model",
+        "model": "item/bow"
+      },
+      "on_true": {
+        "type": "range_dispatch",
+        "property": "use_duration",
+        "scale": 0.05,
+        "fallback": {
+          "type": "model",
+          "model": "item/bow_pulling_0"
+        },
+        "entries": [
+          {
+            "threshold": 0.65,
+            "model": {
+              "type": "model",
+              "model": "item/bow_pulling_1"
+            }
+          },
+          {
+            "threshold": 0.9,
+            "model": {
+              "type": "model",
+              "model": "item/bow_pulling_2"
+            }
+          }
+        ]
+      }
+    },
+    "cases": [
+      {
+        "when": "greenhood_item_default",
+        "model": {
+          "type": "condition",
+          "property": "using_item",
+          "on_false": {
+            "type": "model",
+            "model": "greenhood/bow"
+          },
+          "on_true": {
+            "type": "range_dispatch",
+            "property": "use_duration",
+            "scale": 0.05,
+            "fallback": {
+              "type": "model",
+              "model": "greenhood/bow_pulling_0"
+            },
+            "entries": [
+              {
+                "threshold": 0.65,
+                "model": {
+                  "type": "model",
+                  "model": "greenhood/bow_pulling_1"
+                }
+              },
+              {
+                "threshold": 0.9,
+                "model": {
+                  "type": "model",
+                  "model": "greenhood/bow_pulling_2"
+                }
               }
+            ]
+          }
+        }
+      },
+      {
+        "when": "greenhood_item_masterskin",
+        "model": {
+          "type": "condition",
+          "property": "using_item",
+          "on_false": {
+            "type": "model",
+            "model": "greenhood/bow"
+          },
+          "on_true": {
+            "type": "range_dispatch",
+            "property": "use_duration",
+            "scale": 0.05,
+            "fallback": {
+              "type": "model",
+              "model": "greenhood/bow_pulling_0"
+            },
+            "entries": [
+              {
+                "threshold": 0.65,
+                "model": {
+                  "type": "model",
+                  "model": "greenhood/bow_pulling_1"
+                }
+              },
+              {
+                "threshold": 0.9,
+                "model": {
+                  "type": "model",
+                  "model": "greenhood/bow_pulling_2"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "when": "greenhood_item_bluehood",
+        "model": {
+          "type": "condition",
+          "property": "using_item",
+          "on_false": {
+            "type": "model",
+            "model": "greenhood/skins/bluehood_bow"
+          },
+          "on_true": {
+            "type": "range_dispatch",
+            "property": "use_duration",
+            "scale": 0.05,
+            "fallback": {
+              "type": "model",
+              "model": "greenhood/skins/bluehood_bow_pulling_0"
+            },
+            "entries": [
+              {
+                "threshold": 0.65,
+                "model": {
+                  "type": "model",
+                  "model": "greenhood/skins/bluehood_bow_pulling_1"
+                }
+              },
+              {
+                "threshold": 0.9,
+                "model": {
+                  "type": "model",
+                  "model": "greenhood/skins/bluehood_bow_pulling_2"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "when": "greenhood_item_darkarcher",
+        "model": {
+          "type": "condition",
+          "property": "using_item",
+          "on_false": {
+            "type": "model",
+            "model": "greenhood/skins/greenhood_darkarcher/bow"
+          },
+          "on_true": {
+            "type": "range_dispatch",
+            "property": "use_duration",
+            "scale": 0.05,
+            "fallback": {
+              "type": "model",
+              "model": "greenhood/skins/greenhood_darkarcher/bow_pulling_0"
+            },
+            "entries": [
+              {
+                "threshold": 0.65,
+                "model": {
+                  "type": "model",
+                  "model": "greenhood/skins/greenhood_darkarcher/bow_pulling_1"
+                }
+              },
+              {
+                "threshold": 0.9,
+                "model": {
+                  "type": "model",
+                  "model": "greenhood/skins/greenhood_darkarcher/bow_pulling_2"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "when": "greenhood_item_hawkguy",
+        "model": {
+          "type": "condition",
+          "property": "using_item",
+          "on_false": {
+            "type": "model",
+            "model": "greenhood/skins/greenhood_hawkguy/bow"
+          },
+          "on_true": {
+            "type": "range_dispatch",
+            "property": "use_duration",
+            "scale": 0.05,
+            "fallback": {
+              "type": "model",
+              "model": "greenhood/skins/greenhood_hawkguy/bow_pulling_0"
+            },
+            "entries": [
+              {
+                "threshold": 0.65,
+                "model": {
+                  "type": "model",
+                  "model": "greenhood/skins/greenhood_hawkguy/bow_pulling_1"
+                }
+              },
+              {
+                "threshold": 0.9,
+                "model": {
+                  "type": "model",
+                  "model": "greenhood/skins/greenhood_hawkguy/bow_pulling_2"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
 }
