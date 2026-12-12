@@ -829,6 +829,11 @@
 			"rotation": [0, 0, -45],
 			"translation": [1.7, 1.51, 0],
 			"scale": [1, 0.6, 0]
+		},
+		"head": {
+			"rotation": [90, 0, 0],
+			"translation": [0, 0, 6],
+			"scale": [1.5, 1.5, 1.5]
 		}
 	}
 }

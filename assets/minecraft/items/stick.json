@@ -1,1939 +1,2072 @@
 {
-    "model":  {
-                  "type":  "select",
-                  "property":  "custom_model_data",
-                  "fallback":  {
-                                   "type":  "model",
-                                   "model":  "item/stick"
-                               },
-                  "cases":  [
-                                {
-                                    "when":  "blud_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "blud_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "blud_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "blud_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "botmon_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "botmon/botarang_hand"
-                                              }
-                                },
-                                {
-                                    "when":  "botmon_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "botmon/botarangms"
-                                              }
-                                },
-                                {
-                                    "when":  "botmon_item_botmonwholaughs",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "botmon/bwlscythe"
-                                              }
-                                },
-                                {
-                                    "when":  "botmon_item_racer",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "botmon/racerang"
-                                              }
-                                },
-                                {
-                                    "when":  "botmon_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "botmon_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "botmon_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "botmon_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "bug_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "bug/hollow_nail"
-                                              }
-                                },
-                                {
-                                    "when":  "bug_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "bug/needle"
-                                              }
-                                },
-                                {
-                                    "when":  "bug_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "bug_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "bug_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "bug_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "bulk_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "bulk/bulkfist"
-                                              }
-                                },
-                                {
-                                    "when":  "bulk_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "bulk/abominationfist"
-                                              }
-                                },
-                                {
-                                    "when":  "bulk_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "bulk_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "bulk_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "bulk_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "cakemonster_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cakemonster/rollingpin"
-                                              }
-                                },
-                                {
-                                    "when":  "cakemonster_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cakemonster/cakepan"
-                                              }
-                                },
-                                {
-                                    "when":  "cakemonster_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "cakemonster_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "cakemonster_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "cakemonster_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/cryomancersword"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/cryomancerhammer"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_auroramancer",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/aurorasword"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_pyromancer",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/pyrosword"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "greenhood_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "greenhood_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "greenhood_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "greenhood_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "flush_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "flush/fist"
-                                              }
-                                },
-                                {
-                                    "when":  "flush_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "flush/reversefist"
-                                              }
-                                },
-                                {
-                                    "when":  "flush_item_zoomer",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "flush/skins/black_fist"
-                                              }
-                                },
-                                {
-                                    "when":  "flush_item_black_flush",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "flush/skins/black_fist"
-                                              }
-                                },
-                                {
-                                    "when":  "flush_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "flush_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "flush_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "flush_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "predditor_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "predditor_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "predditor_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "predditor_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "tinmanator_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "tinmanator/shotgun"
-                                              }
-                                },
-                                {
-                                    "when":  "tinmanator_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "tinmanator/shotgun"
-                                              }
-                                },
-                                {
-                                    "when":  [
-                                                 "tinmanator_spin1_default",
-                                                 "tinmanator_spin1_masterskin"
-                                             ],
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "tinmanator/shotgunspin1"
-                                              }
-                                },
-                                {
-                                    "when":  [
-                                                 "tinmanator_spin2_default",
-                                                 "tinmanator_spin2_masterskin"
-                                             ],
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "tinmanator/shotgunspin2"
-                                              }
-                                },
-                                {
-                                    "when":  [
-                                                 "tinmanator_spin3_default",
-                                                 "tinmanator_spin3_masterskin"
-                                             ],
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "tinmanator/shotgunspin3"
-                                              }
-                                },
-                                {
-                                    "when":  "tinmanator_minigun_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "punishgers/rifle"
-                                              }
-                                },
-                                {
-                                    "when":  "tinmanator_minigun_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "punishgers/rifle"
-                                              }
-                                },
-                                {
-                                    "when":  "tinmanator_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "tinmanator_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "tinmanator_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "tinmanator_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "thanos_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "thanos/gauntlet"
-                                              }
-                                },
-                                {
-                                    "when":  "thanos_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "thanos_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "thanos_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "thanos_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "redpool_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "deadpool/deagle"
-                                              }
-                                },
-                                {
-                                    "when":  "redpool_itemdown_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "deadpool/deagle_down"
-                                              }
-                                },
-                                {
-                                    "when":  "redpool_katana_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "deadpool/katana"
-                                              }
-                                },
-                                {
-                                    "when":  "redpool_katana_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "deadpool/katana"
-                                              }
-                                },
-                                {
-                                    "when":  "redpool_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "redpool_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "redpool_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "redpool_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "thor_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "thor/mjolnir"
-                                              }
-                                },
-                                {
-                                    "when":  "bort_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "bort_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "bort_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "bort_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "aquaman_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "aquaman_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "aquaman_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "aquaman_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "dio_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "dio/knife"
-                                              }
-                                },
-                                {
-                                    "when":  "dio_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "dio_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "dio_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "dio_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "gravyjones_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "gravyjones/cannon"
-                                              }
-                                },
-                                {
-                                    "when":  "gravyjones_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "gravyjones/cannon"
-                                              }
-                                },
-                                {
-                                    "when":  "gravyjones_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "gravyjones_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "gravyjones_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "gravyjones_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/karakotfist"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/karakotfistms"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_ult",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/karakotfist"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "marauder_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "marauder/lightsaber"
-                                              }
-                                },
-                                {
-                                    "when":  "marauder_item_jedi",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "marauder/jedisaber"
-                                              }
-                                },
-                                {
-                                    "when":  "marauder_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "marauder/unstablesabre"
-                                              }
-                                },
-                                {
-                                    "when":  "marauder_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "marauder_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "marauder_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "marauder_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "pokita_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "pokita/chainsaw"
-                                              }
-                                },
-                                {
-                                    "when":  "pokita_item_hell",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "pokita/chainsaw"
-                                              }
-                                },
-                                {
-                                    "when":  "pokita_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "pokita/chainsaw"
-                                              }
-                                },
-                                {
-                                    "when":  "pokita_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "pokita_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "pokita_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "pokita_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "pug_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "pug/pugfist"
-                                              }
-                                },
-                                {
-                                    "when":  "pug_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "pug/pugrattle"
-                                              }
-                                },
-                                {
-                                    "when":  "pug_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "pug_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "pug_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "pug_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "punishgers_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "punishgers/rifle"
-                                              }
-                                },
-                                {
-                                    "when":  "punishgers_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "punishgers/rifle"
-                                              }
-                                },
-                                {
-                                    "when":  "punishgers_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "punishgers_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "punishgers_shotgun_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "punishgers/shotgun"
-                                              }
-                                },
-                                {
-                                    "when":  "punishgers_shotgun_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "punishgers/shotgun"
-                                              }
-                                },
-                                {
-                                    "when":  "punishgers_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "punishgers_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "railgunner_grenadelauncher_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cluck/grenade_launcher"
-                                              }
-                                },
-                                {
-                                    "when":  "railgunner_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cluck/railgun"
-                                              }
-                                },
-                                {
-                                    "when":  "railgunner_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cluck/mosin"
-                                              }
-                                },
-                                {
-                                    "when":  "railgunner_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "railgunner_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "railgunner_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "railgunner_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "sgt_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "sgt/shield"
-                                              }
-                                },
-                                {
-                                    "when":  "sgt_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "sgt/ms_shield"
-                                              }
-                                },
-                                {
-                                    "when":  "sgt_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "sgt_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "sgt_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "sgt_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "shoop_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "shoop/shooplaser"
-                                              }
-                                },
-                                {
-                                    "when":  "shoop_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "shoop/shooplaserms"
-                                              }
-                                },
-                                {
-                                    "when":  "shoop_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "shoop_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "shoop_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "shoop_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "shorn_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "shorn/hoof"
-                                              }
-                                },
-                                {
-                                    "when":  "shorn_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "shorn/hoof"
-                                              }
-                                },
-                                {
-                                    "when":  "shorn_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "shorn_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "shorn_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "shorn_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "skullfire/skullfiredeagle"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "skullfire/skullfiredeaglems"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_item_ult",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "skullfire/skullfiredeagleflame"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "spooderman/spoodermanfist"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "spooderman/vanoomfist"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "tinman_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "tinman/tinmangun"
-                                              }
-                                },
-                                {
-                                    "when":  "tinman_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "tinman/mstinmangun"
-                                              }
-                                },
-                                {
-                                    "when":  "tinman_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "tinman_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "tinman_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "tinman_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "voidcrawler_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "voidcrawler/bluesword"
-                                              }
-                                },
-                                {
-                                    "when":  "voidcrawler_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "voidcrawler/redsword"
-                                              }
-                                },
-                                {
-                                    "when":  "voidcrawler_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "voidcrawler_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "voidcrawler_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "voidcrawler_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "mrmonster_item_default",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "mrmonster/monsterfist"
-                                              }
-                                },
-                                {
-                                    "when":  "mrmonster_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "mrmonster/wazokkifist"
-                                              }
-                                },
-                                {
-                                    "when":  "redpool_item_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "deadpool/deagle_painted"
-                                              }
-                                },
-                                {
-                                    "when":  "redpool_itemdown_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "deadpool/deagle_down_painted"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_ult_masterskin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/karakotfistms"
-                                              }
-                                },
-                                {
-                                    "when":  "botmon_item_beyond",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "botmon/skins/beyond_item"
-                                              }
-                                },
-                                {
-                                    "when":  "bulk_item_gold",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "bulk/skins/gold_item"
-                                              }
-                                },
-                                {
-                                    "when":  "bulk_item_redbulk",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "bulk/skins/redbulk_item"
-                                              }
-                                },
-                                {
-                                    "when":  "cakemonster_item_donut",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cakemonster/rollingpin"
-                                              }
-                                },
-                                {
-                                    "when":  "cakemonster_item_rock",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cakemonster/skins/rock_item"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_subzero",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/skins/subzero_item"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_aurora",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/skins/aurora_item"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_beerus",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/skins/beerus_item"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_boo",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/skins/boo_item"
-                                              }
-                                },
-                                {
-                                    "when":  "marauder_item_maul",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "marauder/skins/maul_item"
-                                              }
-                                },
-                                {
-                                    "when":  "marauder_item_opress",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "marauder/skins/opress_item"
-                                              }
-                                },
-                                {
-                                    "when":  "marauder_item_sion",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "marauder/skins/sion_item"
-                                              }
-                                },
-                                {
-                                    "when":  "marauder_item_nihlus",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "marauder/skins/nihlus_item"
-                                              }
-                                },
-                                {
-                                    "when":  "pug_item_shiba",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "pug/pugfist"
-                                              }
-                                },
-                                {
-                                    "when":  "pug_item_mob_boss",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "pug/skins/mob_boss_glove"
-                                              }
-                                },
-                                {
-                                    "when":  "railgunner_item_pheasant",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "railgunner/skins/pheasant_item"
-                                              }
-                                },
-                                {
-                                    "when":  "railgunner_grenadelauncher_pheasant",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cluck/grenade_launcher"
-                                              }
-                                },
-                                {
-                                    "when":  "sgt_item_peasant",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "sgt/skins/peasant_item"
-                                              }
-                                },
-                                {
-                                    "when":  "sgt_item_bucks",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "sgt/skins/bucks_item"
-                                              }
-                                },
-                                {
-                                    "when":  "sgt_item_sergeant_america",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "sgt/skins/sergeant_america_item"
-                                              }
-                                },
-                                {
-                                    "when":  "sgt_item_multitasker",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "sgt/skins/multitasker_item"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_item_terminator",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "skullfire/skins/terminator_item"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_item_crossbones",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "skullfire/skins/crossbones_item"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_item_crossbones_ult",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "skullfire/skins/crossbones_fire"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_item_cleaner",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "skullfire/skins/cleaner_item"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_item_cleaner_ult",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "skullfire/skins/cleaner_fire"
-                                              }
-                                },
-                                {
-                                    "when":  "skullfire_item_cosmic",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "skullfire/skullfiredeagle"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_item_2099",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "spooderman/skins/2099_item"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_item_2099_classic",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "spooderman/skins/2099_classic_item"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_item_symbiote",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "spooderman/skins/symbiote_item"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_item_comic_symbiote",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "spooderman/skins/comic_symbiote_item"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_item_noir",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "spooderman/skins/noir_item"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_item_zombie",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "spooderman/skins/zombie_item"
-                                              }
-                                },
-                                {
-                                    "when":  "spooderman_item_coornege",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "spooderman/skins/coornege_item"
-                                              }
-                                },
-                                {
-                                    "when":  "tinman_item_superior",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "tinman/tinmangun"
-                                              }
-                                },
-                                {
-                                    "when":  "tinman_item_bulkbuster_mk2",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "tinman/skins/bulkbuster_mk2_item"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_iceman",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/skins/iceman_item"
-                                              }
-                                },
-                                {
-                                    "when":  "bulk_item_theguy",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "bulk/skins/theguy_item"
-                                              }
-                                },
-                                {
-                                    "when":  "cakemonster_item_redvelvet",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cakemonster/skins/redvelvet_item"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_gokublack",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/karakotfist"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_ult_gokublack",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/karakotfist"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_ultrainstinct",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/karakotfist"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_ult_ultrainstinct",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/karakotfist"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_aquamancer",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "cryomancer/skins/aquamancer_item"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_thundermancer",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/skins/cryomancer_thundermancer/thunderbrand"
-                                              }
-                                },
-                                {
-                                    "when":  "voidcrawler_item_requiem",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "voidcrawler/skins/voidcrawler_requiem/requiem_of_hell"
-                                              }
-                                },
-                                {
-                                    "when":  "bug_item_voidknight",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "bug/skins/bug_voidknight/nail"
-                                              }
-                                },
-                                {
-                                    "when":  "mrmonster_item_sully",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "mrmonster/skins/mrmonster_sully/fist"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_broly",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/skins/broly_item"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_ult_broly",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/skins/broly_item"
-                                              }
-                                },
-                                {
-                                    "when":  "railgunner_grenadelauncher_babychick",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cluck/grenade_launcher"
-                                              }
-                                },
-                                {
-                                    "when":  "railgunner_item_babychick",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cluck/railgun"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_krillin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/karakotfist"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_ult_krillin",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/karakotfist"
-                                              }
-                                },
-                                {
-                                    "when":  "voidcrawler_item_zombievoid",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "voidcrawler/skins/voidcrawler_zombievoid/creationsplitter"
-                                              }
-                                },
-                                {
-                                    "when":  "tinman_item_tinpatriot",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "tinman/skins/tinman_tinpatriot/gun"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_eoz",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/skins/eoz_fist"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_ult_eoz",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/skins/eoz_fist"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_bomber",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/skins/eoz_fist"
-                                              }
-                                },
-                                {
-                                    "when":  "karakot_item_ult_bomber",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "karakot/skins/eoz_fist"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_sakuramancer",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/skins/cryomancer_sakuramancer/mysticalspellblade"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_lichking",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/skins/cryomancer_lichking/awakened_lichblade"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_lunarfrost",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/skins/cryomancer_lunarfrost/moonlight"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_frostbreaker",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/skins/cryomancer_frostbreaker/frostaxe"
-                                              }
-                                },
-                                {
-                                    "when":  "shoop_item_cyborg",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "shoop/skins/cyborg_laser_item"
-                                              }
-                                },
-                                {
-                                    "when":  "voidcrawler_item_classy",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "voidcrawler/skins/voidcrawler_classy/cane"
-                                              }
-                                },
-                                {
-                                    "when":  "cakemonster_item_cookie",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cakemonster/skins/cakemonster_cookie/fist"
-                                              }
-                                },
-                                {
-                                    "when":  "cryomancer_item_elder",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "cryomancer/skins/cryomancer_elder/staff"
-                                              }
-                                },
-                                {
-                                    "when":  "charkole_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "charkole_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "charkole_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "charkole_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "crossbone_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "crossbone_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "crossbone_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "crossbone_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "mrmonster_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "mrmonster_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "mrmonster_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "mrmonster_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "sato_secondary_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "sato_secondary_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/secondary"
-                                              }
-                                },
-                                {
-                                    "when":  "sato_ultimate_notready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate_charging"
-                                              }
-                                },
-                                {
-                                    "when":  "sato_ultimate_ready",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "universal/ultimate"
-                                              }
-                                },
-                                {
-                                    "when":  "mrmonster_item_angry",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "mrmonster/monsterfist"
-                                              }
-                                },
-                                {
-                                    "when":  "pokita_item_transparent",
-                                    "model":  {
-                                                  "type":  "model",
-                                                  "model":  "pokita/chainsaw_transparent"
-                                              }
-                                }
-                            ]
-              }
+  "model": {
+    "type": "select",
+    "property": "custom_model_data",
+    "fallback": {
+      "type": "model",
+      "model": "item/stick"
+    },
+    "cases": [
+      {
+        "when": "blud_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "blud_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "blud_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "blud_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "botmon_item_default",
+        "model": {
+          "type": "model",
+          "model": "botmon/botarang_hand"
+        }
+      },
+      {
+        "when": "botmon_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "botmon/botarangms"
+        }
+      },
+      {
+        "when": "botmon_item_botmonwholaughs",
+        "model": {
+          "type": "model",
+          "model": "botmon/bwlscythe"
+        }
+      },
+      {
+        "when": "botmon_item_racer",
+        "model": {
+          "type": "model",
+          "model": "botmon/racerang"
+        }
+      },
+      {
+        "when": "botmon_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "botmon_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "botmon_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "botmon_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "bug_item_default",
+        "model": {
+          "type": "model",
+          "model": "bug/hollow_nail"
+        }
+      },
+      {
+        "when": "bug_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "bug/needle"
+        }
+      },
+      {
+        "when": "bug_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "bug_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "bug_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "bug_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "bulk_item_default",
+        "model": {
+          "type": "model",
+          "model": "bulk/bulkfist"
+        }
+      },
+      {
+        "when": "bulk_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "bulk/abominationfist"
+        }
+      },
+      {
+        "when": "bulk_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "bulk_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "bulk_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "bulk_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "cakemonster_item_default",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/rollingpin"
+        }
+      },
+      {
+        "when": "cakemonster_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/cakepan"
+        }
+      },
+      {
+        "when": "cakemonster_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "cakemonster_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "cakemonster_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "cakemonster_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "cryomancer_item_default",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/cryomancersword"
+        }
+      },
+      {
+        "when": "cryomancer_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/cryomancerhammer"
+        }
+      },
+      {
+        "when": "cryomancer_item_auroramancer",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/aurorasword"
+        }
+      },
+      {
+        "when": "cryomancer_item_pyromancer",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/pyrosword"
+        }
+      },
+      {
+        "when": "cryomancer_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "cryomancer_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "cryomancer_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "cryomancer_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "greenhood_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "greenhood_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "greenhood_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "greenhood_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "flush_item_default",
+        "model": {
+          "type": "model",
+          "model": "flush/fist"
+        }
+      },
+      {
+        "when": "flush_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "flush/reversefist"
+        }
+      },
+      {
+        "when": "flush_item_zoomer",
+        "model": {
+          "type": "model",
+          "model": "flush/skins/black_fist"
+        }
+      },
+      {
+        "when": "flush_item_black_flush",
+        "model": {
+          "type": "model",
+          "model": "flush/skins/black_fist"
+        }
+      },
+      {
+        "when": "flush_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "flush_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "flush_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "flush_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "predditor_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "predditor_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "predditor_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "predditor_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "tinmanator_item_default",
+        "model": {
+          "type": "model",
+          "model": "tinmanator/shotgun"
+        }
+      },
+      {
+        "when": "tinmanator_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "tinmanator/shotgun"
+        }
+      },
+      {
+        "when": [
+          "tinmanator_spin1_default",
+          "tinmanator_spin1_masterskin"
+        ],
+        "model": {
+          "type": "model",
+          "model": "tinmanator/shotgunspin1"
+        }
+      },
+      {
+        "when": [
+          "tinmanator_spin2_default",
+          "tinmanator_spin2_masterskin"
+        ],
+        "model": {
+          "type": "model",
+          "model": "tinmanator/shotgunspin2"
+        }
+      },
+      {
+        "when": [
+          "tinmanator_spin3_default",
+          "tinmanator_spin3_masterskin"
+        ],
+        "model": {
+          "type": "model",
+          "model": "tinmanator/shotgunspin3"
+        }
+      },
+      {
+        "when": "tinmanator_minigun_default",
+        "model": {
+          "type": "model",
+          "model": "punishgers/rifle"
+        }
+      },
+      {
+        "when": "tinmanator_minigun_masterskin",
+        "model": {
+          "type": "model",
+          "model": "punishgers/rifle"
+        }
+      },
+      {
+        "when": "tinmanator_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "tinmanator_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "tinmanator_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "tinmanator_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "thanos_item_default",
+        "model": {
+          "type": "model",
+          "model": "thanos/gauntlet"
+        }
+      },
+      {
+        "when": "thanos_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "thanos_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "thanos_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "thanos_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "redpool_item_default",
+        "model": {
+          "type": "model",
+          "model": "deadpool/deagle"
+        }
+      },
+      {
+        "when": "redpool_itemdown_default",
+        "model": {
+          "type": "model",
+          "model": "deadpool/deagle_down"
+        }
+      },
+      {
+        "when": "redpool_katana_default",
+        "model": {
+          "type": "model",
+          "model": "deadpool/katana"
+        }
+      },
+      {
+        "when": "redpool_katana_masterskin",
+        "model": {
+          "type": "model",
+          "model": "deadpool/katana"
+        }
+      },
+      {
+        "when": "redpool_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "redpool_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "redpool_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "redpool_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "thor_item_default",
+        "model": {
+          "type": "model",
+          "model": "thor/mjolnir"
+        }
+      },
+      {
+        "when": "bort_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "bort_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "bort_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "bort_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "aquaman_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "aquaman_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "aquaman_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "aquaman_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "dio_item_default",
+        "model": {
+          "type": "model",
+          "model": "dio/knife"
+        }
+      },
+      {
+        "when": "dio_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "dio_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "dio_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "dio_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "gravyjones_item_default",
+        "model": {
+          "type": "model",
+          "model": "gravyjones/cannon"
+        }
+      },
+      {
+        "when": "gravyjones_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "gravyjones/cannon"
+        }
+      },
+      {
+        "when": "gravyjones_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "gravyjones_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "gravyjones_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "gravyjones_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "karakot_item_default",
+        "model": {
+          "type": "model",
+          "model": "karakot/karakotfist"
+        }
+      },
+      {
+        "when": "karakot_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "karakot/karakotfistms"
+        }
+      },
+      {
+        "when": "karakot_item_ult",
+        "model": {
+          "type": "model",
+          "model": "karakot/karakotfist"
+        }
+      },
+      {
+        "when": "karakot_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "karakot_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "karakot_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "karakot_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "marauder_item_default",
+        "model": {
+          "type": "model",
+          "model": "marauder/lightsaber"
+        }
+      },
+      {
+        "when": "marauder_item_jedi",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_jedi/saber"
+        }
+      },
+      {
+        "when": "marauder_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "marauder/unstablesabre"
+        }
+      },
+      {
+        "when": "marauder_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "marauder_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "marauder_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "marauder_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "pokita_item_default",
+        "model": {
+          "type": "model",
+          "model": "pokita/chainsaw"
+        }
+      },
+      {
+        "when": "pokita_item_hell",
+        "model": {
+          "type": "model",
+          "model": "pokita/chainsaw"
+        }
+      },
+      {
+        "when": "pokita_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "pokita/chainsaw"
+        }
+      },
+      {
+        "when": "pokita_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "pokita_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "pokita_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "pokita_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "pug_item_default",
+        "model": {
+          "type": "model",
+          "model": "pug/pugfist"
+        }
+      },
+      {
+        "when": "pug_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "pug/pugrattle"
+        }
+      },
+      {
+        "when": "pug_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "pug_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "pug_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "pug_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "punishgers_item_default",
+        "model": {
+          "type": "model",
+          "model": "punishgers/rifle"
+        }
+      },
+      {
+        "when": "punishgers_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "punishgers/rifle"
+        }
+      },
+      {
+        "when": "punishgers_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "punishgers_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "punishgers_shotgun_default",
+        "model": {
+          "type": "model",
+          "model": "punishgers/shotgun"
+        }
+      },
+      {
+        "when": "punishgers_shotgun_masterskin",
+        "model": {
+          "type": "model",
+          "model": "punishgers/shotgun"
+        }
+      },
+      {
+        "when": "punishgers_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "punishgers_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "railgunner_grenadelauncher_default",
+        "model": {
+          "type": "model",
+          "model": "cluck/grenade_launcher"
+        }
+      },
+      {
+        "when": "railgunner_item_default",
+        "model": {
+          "type": "model",
+          "model": "cluck/railgun"
+        }
+      },
+      {
+        "when": "railgunner_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "cluck/mosin"
+        }
+      },
+      {
+        "when": "railgunner_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "railgunner_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "railgunner_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "railgunner_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "sgt_item_default",
+        "model": {
+          "type": "model",
+          "model": "sgt/shield"
+        }
+      },
+      {
+        "when": "sgt_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "sgt/ms_shield"
+        }
+      },
+      {
+        "when": "sgt_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "sgt_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "sgt_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "sgt_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "shoop_item_default",
+        "model": {
+          "type": "model",
+          "model": "shoop/shooplaser"
+        }
+      },
+      {
+        "when": "shoop_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "shoop/shooplaserms"
+        }
+      },
+      {
+        "when": "shoop_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "shoop_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "shoop_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "shoop_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "shorn_item_default",
+        "model": {
+          "type": "model",
+          "model": "shorn/hoof"
+        }
+      },
+      {
+        "when": "shorn_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "shorn/hoof"
+        }
+      },
+      {
+        "when": "shorn_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "shorn_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "shorn_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "shorn_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "skullfire_item_default",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skullfiredeagle"
+        }
+      },
+      {
+        "when": "skullfire_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skullfiredeaglems"
+        }
+      },
+      {
+        "when": "skullfire_item_ult",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skullfiredeagleflame"
+        }
+      },
+      {
+        "when": "skullfire_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "skullfire_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "skullfire_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "skullfire_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "spooderman_item_default",
+        "model": {
+          "type": "model",
+          "model": "spooderman/spoodermanfist"
+        }
+      },
+      {
+        "when": "spooderman_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "spooderman/vanoomfist"
+        }
+      },
+      {
+        "when": "spooderman_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "spooderman_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "spooderman_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "spooderman_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "tinman_item_default",
+        "model": {
+          "type": "model",
+          "model": "tinman/tinmangun"
+        }
+      },
+      {
+        "when": "tinman_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "tinman/mstinmangun"
+        }
+      },
+      {
+        "when": "tinman_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "tinman_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "tinman_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "tinman_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "voidcrawler_item_default",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/bluesword"
+        }
+      },
+      {
+        "when": "voidcrawler_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/redsword"
+        }
+      },
+      {
+        "when": "voidcrawler_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "voidcrawler_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "voidcrawler_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "voidcrawler_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "mrmonster_item_default",
+        "model": {
+          "type": "model",
+          "model": "mrmonster/monsterfist"
+        }
+      },
+      {
+        "when": "mrmonster_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "mrmonster/wazokkifist"
+        }
+      },
+      {
+        "when": "redpool_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "deadpool/deagle_painted"
+        }
+      },
+      {
+        "when": "redpool_itemdown_masterskin",
+        "model": {
+          "type": "model",
+          "model": "deadpool/deagle_down_painted"
+        }
+      },
+      {
+        "when": "karakot_item_ult_masterskin",
+        "model": {
+          "type": "model",
+          "model": "karakot/karakotfistms"
+        }
+      },
+      {
+        "when": "botmon_item_beyond",
+        "model": {
+          "type": "model",
+          "model": "botmon/skins/beyond_item"
+        }
+      },
+      {
+        "when": "bulk_item_gold",
+        "model": {
+          "type": "model",
+          "model": "bulk/skins/gold_item"
+        }
+      },
+      {
+        "when": "bulk_item_redbulk",
+        "model": {
+          "type": "model",
+          "model": "bulk/skins/redbulk_item"
+        }
+      },
+      {
+        "when": "cakemonster_item_donut",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/rollingpin"
+        }
+      },
+      {
+        "when": "cakemonster_item_rock",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/skins/rock_item"
+        }
+      },
+      {
+        "when": "cryomancer_item_subzero",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/subzero_item"
+        }
+      },
+      {
+        "when": "cryomancer_item_aurora",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/aurora_item"
+        }
+      },
+      {
+        "when": "karakot_item_beerus",
+        "model": {
+          "type": "model",
+          "model": "karakot/skins/beerus_item"
+        }
+      },
+      {
+        "when": "karakot_item_boo",
+        "model": {
+          "type": "model",
+          "model": "karakot/skins/boo_item"
+        }
+      },
+      {
+        "when": "marauder_item_maul",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/maul_item"
+        }
+      },
+      {
+        "when": "marauder_item_opress",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/opress_item"
+        }
+      },
+      {
+        "when": "marauder_item_sion",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/sion_item"
+        }
+      },
+      {
+        "when": "marauder_item_nihlus",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/nihlus_item"
+        }
+      },
+      {
+        "when": "pug_item_shiba",
+        "model": {
+          "type": "model",
+          "model": "pug/pugfist"
+        }
+      },
+      {
+        "when": "pug_item_mob_boss",
+        "model": {
+          "type": "model",
+          "model": "pug/skins/mob_boss_glove"
+        }
+      },
+      {
+        "when": "railgunner_item_pheasant",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/pheasant_item"
+        }
+      },
+      {
+        "when": "railgunner_grenadelauncher_pheasant",
+        "model": {
+          "type": "model",
+          "model": "cluck/grenade_launcher"
+        }
+      },
+      {
+        "when": "sgt_item_peasant",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/peasant_item"
+        }
+      },
+      {
+        "when": "sgt_item_bucks",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/bucks_item"
+        }
+      },
+      {
+        "when": "sgt_item_sergeant_america",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/sergeant_america_item"
+        }
+      },
+      {
+        "when": "sgt_item_multitasker",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/multitasker_item"
+        }
+      },
+      {
+        "when": "skullfire_item_terminator",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/terminator_item"
+        }
+      },
+      {
+        "when": "skullfire_item_crossbones",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/crossbones_item"
+        }
+      },
+      {
+        "when": "skullfire_item_crossbones_ult",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/crossbones_fire"
+        }
+      },
+      {
+        "when": "skullfire_item_cleaner",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/cleaner_item"
+        }
+      },
+      {
+        "when": "skullfire_item_cleaner_ult",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/cleaner_fire"
+        }
+      },
+      {
+        "when": "skullfire_item_cosmic",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skullfiredeagle"
+        }
+      },
+      {
+        "when": "spooderman_item_2099",
+        "model": {
+          "type": "model",
+          "model": "spooderman/skins/2099_item"
+        }
+      },
+      {
+        "when": "spooderman_item_2099_classic",
+        "model": {
+          "type": "model",
+          "model": "spooderman/skins/2099_classic_item"
+        }
+      },
+      {
+        "when": "spooderman_item_symbiote",
+        "model": {
+          "type": "model",
+          "model": "spooderman/skins/symbiote_item"
+        }
+      },
+      {
+        "when": "spooderman_item_comic_symbiote",
+        "model": {
+          "type": "model",
+          "model": "spooderman/skins/comic_symbiote_item"
+        }
+      },
+      {
+        "when": "spooderman_item_noir",
+        "model": {
+          "type": "model",
+          "model": "spooderman/skins/noir_item"
+        }
+      },
+      {
+        "when": "spooderman_item_zombie",
+        "model": {
+          "type": "model",
+          "model": "spooderman/skins/zombie_item"
+        }
+      },
+      {
+        "when": "spooderman_item_coornege",
+        "model": {
+          "type": "model",
+          "model": "spooderman/skins/coornege_item"
+        }
+      },
+      {
+        "when": "tinman_item_superior",
+        "model": {
+          "type": "model",
+          "model": "tinman/tinmangun"
+        }
+      },
+      {
+        "when": "tinman_item_bulkbuster_mk2",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/bulkbuster_mk2_item"
+        }
+      },
+      {
+        "when": "cryomancer_item_iceman",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/iceman_item"
+        }
+      },
+      {
+        "when": "bulk_item_theguy",
+        "model": {
+          "type": "model",
+          "model": "bulk/skins/theguy_item"
+        }
+      },
+      {
+        "when": "cakemonster_item_redvelvet",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/skins/redvelvet_item"
+        }
+      },
+      {
+        "when": "karakot_item_gokublack",
+        "model": {
+          "type": "model",
+          "model": "karakot/karakotfist"
+        }
+      },
+      {
+        "when": "karakot_item_ult_gokublack",
+        "model": {
+          "type": "model",
+          "model": "karakot/karakotfist"
+        }
+      },
+      {
+        "when": "karakot_item_ultrainstinct",
+        "model": {
+          "type": "model",
+          "model": "karakot/karakotfist"
+        }
+      },
+      {
+        "when": "karakot_item_ult_ultrainstinct",
+        "model": {
+          "type": "model",
+          "model": "karakot/karakotfist"
+        }
+      },
+      {
+        "when": "cryomancer_item_aquamancer",
+        "model": {
+          "type": "minecraft:model",
+          "model": "cryomancer/skins/aquamancer_item"
+        }
+      },
+      {
+        "when": "cryomancer_item_thundermancer",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/cryomancer_thundermancer/thunderbrand"
+        }
+      },
+      {
+        "when": "voidcrawler_item_requiem",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_requiem/requiem_of_hell"
+        }
+      },
+      {
+        "when": "bug_item_voidknight",
+        "model": {
+          "type": "model",
+          "model": "bug/skins/bug_voidknight/nail"
+        }
+      },
+      {
+        "when": "mrmonster_item_sully",
+        "model": {
+          "type": "model",
+          "model": "mrmonster/skins/mrmonster_sully/fist"
+        }
+      },
+      {
+        "when": "karakot_item_broly",
+        "model": {
+          "type": "model",
+          "model": "karakot/skins/broly_item"
+        }
+      },
+      {
+        "when": "karakot_item_ult_broly",
+        "model": {
+          "type": "model",
+          "model": "karakot/skins/broly_item"
+        }
+      },
+      {
+        "when": "railgunner_grenadelauncher_babychick",
+        "model": {
+          "type": "model",
+          "model": "cluck/grenade_launcher"
+        }
+      },
+      {
+        "when": "railgunner_item_babychick",
+        "model": {
+          "type": "model",
+          "model": "cluck/railgun"
+        }
+      },
+      {
+        "when": "karakot_item_krillin",
+        "model": {
+          "type": "model",
+          "model": "karakot/karakotfist"
+        }
+      },
+      {
+        "when": "karakot_item_ult_krillin",
+        "model": {
+          "type": "model",
+          "model": "karakot/karakotfist"
+        }
+      },
+      {
+        "when": "voidcrawler_item_zombievoid",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_zombievoid/creationsplitter"
+        }
+      },
+      {
+        "when": "tinman_item_tinpatriot",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_tinpatriot/gun"
+        }
+      },
+      {
+        "when": "karakot_item_eoz",
+        "model": {
+          "type": "model",
+          "model": "karakot/skins/eoz_fist"
+        }
+      },
+      {
+        "when": "karakot_item_ult_eoz",
+        "model": {
+          "type": "model",
+          "model": "karakot/skins/eoz_fist"
+        }
+      },
+      {
+        "when": "karakot_item_bomber",
+        "model": {
+          "type": "model",
+          "model": "karakot/skins/eoz_fist"
+        }
+      },
+      {
+        "when": "karakot_item_ult_bomber",
+        "model": {
+          "type": "model",
+          "model": "karakot/skins/eoz_fist"
+        }
+      },
+      {
+        "when": "cryomancer_item_sakuramancer",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/cryomancer_sakuramancer/mysticalspellblade"
+        }
+      },
+      {
+        "when": "cryomancer_item_lichking",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/cryomancer_lichking/awakened_lichblade"
+        }
+      },
+      {
+        "when": "cryomancer_item_lunarfrost",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/cryomancer_lunarfrost/moonlight"
+        }
+      },
+      {
+        "when": "cryomancer_item_frostbreaker",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/cryomancer_frostbreaker/frostaxe"
+        }
+      },
+      {
+        "when": "shoop_item_cyborg",
+        "model": {
+          "type": "model",
+          "model": "shoop/skins/cyborg_laser_item"
+        }
+      },
+      {
+        "when": "voidcrawler_item_classy",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_classy/cane"
+        }
+      },
+      {
+        "when": "cakemonster_item_cookie",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/skins/cakemonster_cookie/fist"
+        }
+      },
+      {
+        "when": "cryomancer_item_elder",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/cryomancer_elder/staff"
+        }
+      },
+      {
+        "when": "charkole_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "charkole_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "charkole_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "charkole_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "crossbone_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "crossbone_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "crossbone_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "crossbone_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "mrmonster_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "mrmonster_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "mrmonster_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "mrmonster_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "sato_secondary_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary_charging"
+        }
+      },
+      {
+        "when": "sato_secondary_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/secondary"
+        }
+      },
+      {
+        "when": "sato_ultimate_notready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate_charging"
+        }
+      },
+      {
+        "when": "sato_ultimate_ready",
+        "model": {
+          "type": "model",
+          "model": "universal/ultimate"
+        }
+      },
+      {
+        "when": "mrmonster_item_angry",
+        "model": {
+          "type": "model",
+          "model": "mrmonster/monsterfist"
+        }
+      },
+      {
+        "when": "pokita_item_transparent",
+        "model": {
+          "type": "model",
+          "model": "pokita/chainsaw_transparent"
+        }
+      },
+      {
+        "when": "skullfire_item_rider",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/rider_1887"
+        }
+      },
+      {
+        "when": "skullfire_item_rider_ult",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/rider_hellfire"
+        }
+      },
+      {
+        "when": "tinman_item_warcan",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_warcan/gun"
+        }
+      },
+      {
+        "when": "cakemonster_item_elmoe",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/skins/cakemonster_elmoe/fist"
+        }
+      },
+      {
+        "when": "cakemonster_item_grouchy",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/skins/cakemonster_grouchy/fist"
+        }
+      },
+      {
+        "when": "cryomancer_item_cryomas",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/cryomancer_cryomas/enigma"
+        }
+      },
+      {
+        "when": "tinman_item_tinselman",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_tinselman/gun"
+        }
+      },
+      {
+        "when": "cryomancer_item_lavamancer",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/cryomancer_lavamancer/hearthflame"
+        }
+      },
+      {
+        "when": "tinman_item_stoom_tooper",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_stoomtooper/blaster"
+        }
+      },
+      {
+        "when": "tinman_item_stoomtooper",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_stoomtooper/blaster"
+        }
+      },
+      {
+        "when": "botmon_item_nightswing",
+        "model": {
+          "type": "model",
+          "model": "botmon/skins/botmon_nightswing/birdarang_item"
+        }
+      },
+      {
+        "when": "marauder_item_darth_bader",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_darth_bader/saber"
+        }
+      },
+      {
+        "when": "voidcrawler_item_bloodbound",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_bloodbound/vaelith"
+        }
+      },
+      {
+        "when": "cryomancer_item_dieomancer",
+        "model": {
+          "type": "model",
+          "model": "cryomancer/skins/zombie_hammer/hammer"
+        }
+      },
+      {
+        "when": "charkole_item_default",
+        "model": {
+          "type": "model",
+          "model": "charkole/fist"
+        }
+      },
+      {
+        "when": "charkole_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "charkole/fist"
+        }
+      },
+      {
+        "when": "sato_item_default",
+        "model": {
+          "type": "model",
+          "model": "sato/fist"
+        }
+      },
+      {
+        "when": "sato_item_masterskin",
+        "model": {
+          "type": "model",
+          "model": "sato/fist"
+        }
+      },
+      {
+        "when": "voidcrawler_item_yuletide",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_yuletide/sword"
+        }
+      }
+    ]
+  }
 }

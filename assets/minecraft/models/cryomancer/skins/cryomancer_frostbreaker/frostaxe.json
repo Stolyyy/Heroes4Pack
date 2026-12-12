@@ -1050,9 +1050,9 @@
 	"gui_light": "front",
 	"display": {
 		"thirdperson_righthand": {
-			"rotation": [0, -90, 0],
-			"translation": [0, 3.75, 0.5],
-			"scale": [3.7, 3.7, 3.7]
+			"rotation": [-5, -90, 0],
+			"translation": [0, -3.5, 0.5],
+			"scale": [4, 4, 4]
 		},
 		"thirdperson_lefthand": {
 			"rotation": [0, 90, 0],
@@ -1060,8 +1060,8 @@
 			"scale": [3, 3, 3]
 		},
 		"firstperson_righthand": {
-			"rotation": [0, -79, -21],
-			"translation": [-1.25, 4.75, 2],
+			"rotation": [15.67, -82.93, 24.87],
+			"translation": [0, 5, 2],
 			"scale": [2.2, 2.2, 2]
 		},
 		"firstperson_lefthand": {
