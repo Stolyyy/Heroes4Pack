@@ -602,8 +602,8 @@
 		},
 		"firstperson_righthand": {
 			"rotation": [-25.91, -81.38, -42.71],
-			"translation": [0.6, 5, -1.508],
-			"scale": [2.6, 2, 2.2]
+			"translation": [-0.15, 7, -1.758],
+			"scale": [2.6, 2.2, 2.5]
 		},
 		"firstperson_lefthand": {
 			"rotation": [17, -90, 0],
