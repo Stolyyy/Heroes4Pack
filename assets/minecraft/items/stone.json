@@ -1910,6 +1910,146 @@
           "type": "model",
           "model": "sato/blurple"
         }
+      },
+      {
+        "when": "bulk_truck_default",
+        "model": {
+          "type": "model",
+          "model": "bulk/truck"
+        }
+      },
+      {
+        "when": "spooderman_dash_shadow_symbiote",
+        "model": {
+          "type": "model",
+          "model": "spooderman/spooder_dash"
+        }
+      },
+      {
+        "when": "spooderman_web_shadow_symbiote",
+        "model": {
+          "type": "model",
+          "model": "spooderman/skins/symbiote_web"
+        }
+      },
+      {
+        "when": "tinman_punch_prototype",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_prototype/rocket"
+        }
+      },
+      {
+        "when": "tinman_laser_prototype",
+        "model": {
+          "type": "model",
+          "model": "tinman/tinblast"
+        }
+      },
+      {
+        "when": "tinman_overload_prototype",
+        "model": {
+          "type": "model",
+          "model": "tinman/overload"
+        }
+      },
+      {
+        "when": "marauder_item_darth_hideous",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_darth_hideous/saber"
+        }
+      },
+      {
+        "when": "marauder_lightning_darth_hideous",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_darth_hideous/lightning"
+        }
+      },
+      {
+        "when": "tinman_punch_scrapsuit",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_scrapsuit/rocket_hand"
+        }
+      },
+      {
+        "when": "tinman_laser_scrapsuit",
+        "model": {
+          "type": "model",
+          "model": "tinman/tinblast"
+        }
+      },
+      {
+        "when": "tinman_overload_scrapsuit",
+        "model": {
+          "type": "model",
+          "model": "tinman/overload"
+        }
+      },
+      {
+        "when": "tinman_punch_cobalt",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_cobalt/rocket"
+        }
+      },
+      {
+        "when": "tinman_laser_cobalt",
+        "model": {
+          "type": "model",
+          "model": "tinman/tinblast"
+        }
+      },
+      {
+        "when": "tinman_overload_cobalt",
+        "model": {
+          "type": "model",
+          "model": "tinman/overload"
+        }
+      },
+      {
+        "when": "marauder_item_yodel",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_yodel/saber"
+        }
+      },
+      {
+        "when": "marauder_lightning_yodel",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_yodel/lightning"
+        }
+      },
+      {
+        "when": "pug_bite_hellhound",
+        "model": {
+          "type": "model",
+          "model": "pug/bite"
+        }
+      },
+      {
+        "when": "pug_mini_hellhound",
+        "model": {
+          "type": "model",
+          "model": "pug/pugmini"
+        }
+      },
+      {
+        "when": "pug_bite_ghosthound",
+        "model": {
+          "type": "model",
+          "model": "pug/bite"
+        }
+      },
+      {
+        "when": "pug_mini_ghosthound",
+        "model": {
+          "type": "model",
+          "model": "pug/pugmini"
+        }
       }
     ]
   }
