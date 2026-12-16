@@ -1448,6 +1448,118 @@
           "type": "model",
           "model": "voidcrawler/voidcrawlermshead"
         }
+      },
+      {
+        "when": "spooderman_head_shadow_symbiote",
+        "model": {
+          "type": "model",
+          "model": "spooderman/skins/shadow_symbiote_head"
+        }
+      },
+      {
+        "when": "spooderman_spooderbuddy_shadow_symbiote",
+        "model": {
+          "type": "model",
+          "model": "spooderman/skins/shadow_symbiote_spider"
+        }
+      },
+      {
+        "when": "tinman_head_prototype",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_prototype/head"
+        }
+      },
+      {
+        "when": "marauder_head_darth_hideous",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_darth_hideous/head"
+        }
+      },
+      {
+        "when": "redpool_head_mutant_pool",
+        "model": {
+          "type": "model",
+          "model": "deadpool/skins/redpool_mutant_pool/head"
+        }
+      },
+      {
+        "when": "redpool_head_ultimate_redpool",
+        "model": {
+          "type": "model",
+          "model": "deadpool/skins/redpool_ultimate_redpool/head"
+        }
+      },
+      {
+        "when": "redpool_head_tinpool",
+        "model": {
+          "type": "model",
+          "model": "deadpool/skins/redpool_tinpool/head"
+        }
+      },
+      {
+        "when": "tinman_head_scrapsuit",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_scrapsuit/head"
+        }
+      },
+      {
+        "when": "tinman_head_cobalt",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_cobalt/head"
+        }
+      },
+      {
+        "when": "marauder_head_yodel",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_yodel/head"
+        }
+      },
+      {
+        "when": "pug_head_hellhound",
+        "model": {
+          "type": "model",
+          "model": "pug/skins/hellhound_head"
+        }
+      },
+      {
+        "when": "pug_basher_hellhound",
+        "model": {
+          "type": "model",
+          "model": "pug/basher"
+        }
+      },
+      {
+        "when": "pug_princess_hellhound",
+        "model": {
+          "type": "model",
+          "model": "pug/princess"
+        }
+      },
+      {
+        "when": "pug_head_ghosthound",
+        "model": {
+          "type": "model",
+          "model": "pug/skins/ghosthound_head"
+        }
+      },
+      {
+        "when": "pug_basher_ghosthound",
+        "model": {
+          "type": "model",
+          "model": "pug/basher"
+        }
+      },
+      {
+        "when": "pug_princess_ghosthound",
+        "model": {
+          "type": "model",
+          "model": "pug/princess"
+        }
       }
     ]
   }

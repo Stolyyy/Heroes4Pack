@@ -2059,6 +2059,90 @@
           "type": "model",
           "model": "voidcrawler/skins/voidcrawler_yuletide/sword"
         }
+      },
+      {
+        "when": "spooderman_item_shadow_symbiote",
+        "model": {
+          "type": "model",
+          "model": "spooderman/skins/shadow_symbiote_item"
+        }
+      },
+      {
+        "when": "tinman_item_prototype",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_prototype/gun"
+        }
+      },
+      {
+        "when": "marauder_item_darth_hideous",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_darth_hideous/fist"
+        }
+      },
+      {
+        "when": "redpool_item_mutant_pool",
+        "model": {
+          "type": "model",
+          "model": "deadpool/skins/redpool_mutant_pool/deagle"
+        }
+      },
+      {
+        "when": "redpool_itemdown_mutant_pool",
+        "model": {
+          "type": "model",
+          "model": "deadpool/skins/redpool_mutant_pool/deagle_down"
+        }
+      },
+      {
+        "when": "redpool_item_tinpool",
+        "model": {
+          "type": "model",
+          "model": "deadpool/skins/redpool_tinpool/gun"
+        }
+      },
+      {
+        "when": "redpool_itemdown_tinpool",
+        "model": {
+          "type": "model",
+          "model": "deadpool/skins/redpool_tinpool/gun_down"
+        }
+      },
+      {
+        "when": "tinman_item_scrapsuit",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_scrapsuit/hand"
+        }
+      },
+      {
+        "when": "tinman_item_cobalt",
+        "model": {
+          "type": "model",
+          "model": "tinman/skins/tinman_cobalt/gun"
+        }
+      },
+      {
+        "when": "marauder_item_yodel",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_yodel/saber"
+        }
+      },
+      {
+        "when": "pug_item_hellhound",
+        "model": {
+          "type": "model",
+          "model": "pug/skins/hellhound_fist"
+        }
+      },
+      {
+        "when": "pug_item_ghosthound",
+        "model": {
+          "type": "model",
+          "model": "pug/skins/ghosthound_fist"
+        }
       }
     ]
   }
