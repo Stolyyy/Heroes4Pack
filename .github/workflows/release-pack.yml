@@ -1,0 +1,38 @@
+# Builds the server resource pack. Pull requests only check that it builds; a push to main publishes it as a release.
+# The Heroes plugin reads pack.json from the newest release, so nothing has to be zipped or uploaded by hand.
+name: release-pack
+
+on:
+  push:
+    branches: [main]
+    paths: ['assets/**', 'pack.mcmeta', 'pack.png', '.github/**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One publish at a time and in order, so an older commit can never end up as the newest release.
+concurrency:
+  group: release-pack-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        env:
+          VERSION: ${{ github.run_number }}
+        run: bash .github/scripts/build-pack.sh "$VERSION" "https://github.com/$GITHUB_REPOSITORY/releases/download/pack-$VERSION"
+      - name: Publish
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: pack-${{ github.run_number }}
+        run: |
+          gh release create "$TAG" dist/* --target "$GITHUB_SHA" --latest \
+            --title "Pack ${TAG#pack-}" --notes "Built from $GITHUB_SHA."
+          { echo "### Published $TAG"; echo '```json'; cat dist/pack.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
