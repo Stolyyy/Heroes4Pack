@@ -2561,7 +2561,7 @@
 			"translation": [0, -5.5, 1.9]
 		},
 		"firstperson_righthand": {
-			"rotation": [-17, -155, -5],
+			"rotation": [164.24, -12.76, 178.78],
 			"translation": [3.75, 2.5, -2.75],
 			"scale": [0.6, 0.6, 0.6]
 		},
