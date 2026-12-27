@@ -433,6 +433,11 @@
 		"gui": {
 			"rotation": [-30, 135, -45],
 			"translation": [-1.6, 0, 0.6]
+		},
+		"head": {
+			"rotation": [90, 0, 0],
+			"translation": [0, -1, 0],
+			"scale": [1.4, 1.4, 1.4]
 		}
 	}
 }
