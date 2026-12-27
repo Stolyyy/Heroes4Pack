@@ -613,7 +613,8 @@
     "mrmonster.crystal":  {
                               "category":  "master",
                               "sounds":  [
-                                             "mrmonster/crystal"
+                                             "mrmonster/crystal1",
+                                             "mrmonster/crystal2"
                                          ]
                           },
     "mrmonster.pain":  {
