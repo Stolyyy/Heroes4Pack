@@ -265,6 +265,34 @@
                                                   "type":  "model",
                                                   "model":  "universal/passive"
                                               }
+                                },
+                                {
+                                    "when":  "gui_passive_charging-0",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/passive_charging_0"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_passive_charging-1",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/passive_charging_1"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_passive_charging-2",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/passive_charging_2"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_passive_charging-3",
+                                    "model":  {
+                                                  "type":  "model",
+                                                  "model":  "universal/passive_charging_3"
+                                              }
                                 }
                             ]
               }

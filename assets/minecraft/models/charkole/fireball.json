@@ -1,0 +1,117 @@
+{
+	"format_version": "26.3",
+	"credit": "designed_by_hypixel_minecraft_server_with_bdcraft_cubik_pro_0.93_beta_-_http://bdcraft.net",
+	"textures": {
+		"texture": "item/kakarot/kame_do_sphere",
+		"fx": "item/charkole/fireball"
+	},
+	"elements": [
+		{
+			"from": [6, 5.5, 6],
+			"to": [10, 10.5, 10],
+			"faces": {
+				"north": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"east": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"south": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"west": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"up": {"uv": [6, 5.5, 10, 10.5], "texture": "#texture"},
+				"down": {"uv": [10, 10.5, 6, 5.5], "texture": "#texture"}
+			}
+		},
+		{
+			"from": [7, 5, 7],
+			"to": [9, 11, 9],
+			"faces": {
+				"north": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"east": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"south": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"west": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"up": {"uv": [6, 5.5, 10, 10.5], "texture": "#texture"},
+				"down": {"uv": [10, 10.5, 6, 5.5], "texture": "#texture"}
+			}
+		},
+		{
+			"from": [6, 6, 5.5],
+			"to": [10, 10, 10.5],
+			"faces": {
+				"north": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"east": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"south": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"west": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"up": {"uv": [6, 5.5, 10, 10.5], "texture": "#texture"},
+				"down": {"uv": [10, 10.5, 6, 5.5], "texture": "#texture"}
+			}
+		},
+		{
+			"from": [5.5, 6, 6],
+			"to": [10.5, 10, 10],
+			"faces": {
+				"north": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"east": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"south": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"west": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"up": {"uv": [6, 5.5, 10, 10.5], "texture": "#texture"},
+				"down": {"uv": [10, 10.5, 6, 5.5], "texture": "#texture"}
+			}
+		},
+		{
+			"from": [5, 7, 7],
+			"to": [11, 9, 9],
+			"faces": {
+				"north": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"east": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"south": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"west": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"up": {"uv": [6, 5.5, 10, 10.5], "texture": "#texture"},
+				"down": {"uv": [10, 10.5, 6, 5.5], "texture": "#texture"}
+			}
+		},
+		{
+			"from": [7, 7, 5],
+			"to": [9, 9, 11],
+			"faces": {
+				"north": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"east": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"south": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"west": {"uv": [5.5, 6.5, 10.5, 9.5], "texture": "#texture"},
+				"up": {"uv": [6, 5.5, 10, 10.5], "texture": "#texture"},
+				"down": {"uv": [10, 10.5, 6, 5.5], "texture": "#texture"}
+			}
+		},
+		{
+			"from": [0, 7.9375, 0],
+			"to": [16, 8, 16],
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "texture": "#fx"},
+				"down": {"uv": [0, 16, 16, 0], "texture": "#fx"}
+			}
+		},
+		{
+			"from": [8, 0, 0],
+			"to": [8.0625, 16, 16],
+			"faces": {
+				"east": {"uv": [16, 0, 0, 16], "texture": "#fx"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#fx"}
+			}
+		},
+		{
+			"from": [0, 0, 8],
+			"to": [16, 16, 8.0625],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#fx"},
+				"south": {"uv": [16, 0, 0, 16], "texture": "#fx"}
+			}
+		}
+	],
+	"display": {
+		"firstperson_righthand": {
+			"rotation": [0, 0, -41]
+		},
+		"gui": {
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"head": {
+			"scale": [2, 2, 2]
+		}
+	}
+}
