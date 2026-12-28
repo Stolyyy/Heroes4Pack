@@ -393,6 +393,12 @@
                                              "greenhood/crystal"
                                          ]
                           },
+    "greenhood.gravityarrow":  {
+                              "category":  "master",
+                              "sounds":  [
+                                             "greenhood/gravityarrow"
+                                         ]
+                          },
     "greenhood.pain":  {
                            "category":  "master",
                            "sounds":  [
@@ -410,6 +416,12 @@
                               "category":  "master",
                               "sounds":  [
                                              "greenhood/smashed"
+                                         ]
+                          },
+    "greenhood.switch":  {
+                              "category":  "master",
+                              "sounds":  [
+                                             "greenhood/switch"
                                          ]
                           },
     "greenhood.taunt":  {
