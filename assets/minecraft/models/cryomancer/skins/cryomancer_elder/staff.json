@@ -1237,10 +1237,6 @@
 		"thirdperson_righthand": {
 			"translation": [0.25, 1.75, 0.75]
 		},
-		"gui": {
-			"rotation": [-45, 20, 45],
-			"translation": [-1.9, -0.6, 0.5],
-			"scale": [0.8, 0.8, 0.8]
-		}
+		"gui": {"rotation": [-45, 20, 45], "translation": [1.61, -1.9, 0], "scale": [0.511, 0.511, 0.511]}
 	}
 }

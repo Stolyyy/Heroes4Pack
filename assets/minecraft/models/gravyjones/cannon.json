@@ -184,7 +184,7 @@
 			}
 		}
 	],
-	"display": {
+	"display": {"gui": {"rotation": [30, -135, 0], "translation": [0.3, 1.62, 0], "scale": [0.849, 0.849, 0.849]},
 		"thirdperson_righthand": {
 			"translation": [0.25, 0.75, 1.75],
 			"scale": [1.4, 1.25, 1.25]

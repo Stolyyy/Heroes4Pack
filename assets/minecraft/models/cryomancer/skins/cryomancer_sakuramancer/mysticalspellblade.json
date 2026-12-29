@@ -1734,11 +1734,7 @@
 			"translation": [0, 7.75, 0],
 			"scale": [2, 2, 2]
 		},
-		"gui": {
-			"rotation": [0, 0, -42],
-			"translation": [1.75, 2.25, 0],
-			"scale": [2, 2, 2]
-		},
+		"gui": {"rotation": [0, 0, -42], "translation": [1.15, 1.43, 0], "scale": [1.724, 1.724, 1.724]},
 		"head": {
 			"rotation": [0, 0, -132],
 			"translation": [2.25, -15.5, 3.5],

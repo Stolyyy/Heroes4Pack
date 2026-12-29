@@ -1923,11 +1923,7 @@
 			"translation": [0, 7, 0],
 			"scale": [2, 2, 2]
 		},
-		"gui": {
-			"rotation": [0, 0, -43],
-			"translation": [0.75, 0.25, 0],
-			"scale": [2, 2, 2]
-		},
+		"gui": {"rotation": [0, 0, -43], "translation": [0.4, 0.29, 0], "scale": [1.564, 1.564, 1.564]},
 		"head": {
 			"rotation": [0, 0, 144],
 			"translation": [-1.25, -15.25, 3.75],
