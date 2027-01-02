@@ -473,7 +473,7 @@
         "when": "railgunner_clusterbuck_masterskin",
         "model": {
           "type": "model",
-          "model": "cluck/clusterbuck"
+          "model": "railgunner/skins/ammo/masterskin_clusterbuck"
         }
       },
       {
@@ -487,7 +487,7 @@
         "when": "railgunner_item_masterskin",
         "model": {
           "type": "model",
-          "model": "cluck/mosin"
+          "model": "railgunner/skins/soldier_item"
         }
       },
       {
@@ -501,7 +501,7 @@
         "when": "railgunner_rocket_masterskin",
         "model": {
           "type": "model",
-          "model": "cluck/rocket"
+          "model": "railgunner/skins/ammo/masterskin_rocket"
         }
       },
       {
@@ -515,7 +515,7 @@
         "when": "railgunner_satchel_masterskin",
         "model": {
           "type": "model",
-          "model": "cluck/egg"
+          "model": "railgunner/skins/ammo/masterskin_egg"
         }
       },
       {
@@ -984,7 +984,7 @@
         "when": "railgunner_clusterbuck_pheasant",
         "model": {
           "type": "model",
-          "model": "cluck/clusterbuck"
+          "model": "railgunner/skins/ammo/pheasant_clusterbuck"
         }
       },
       {
@@ -998,14 +998,14 @@
         "when": "railgunner_rocket_pheasant",
         "model": {
           "type": "model",
-          "model": "cluck/rocket"
+          "model": "railgunner/skins/ammo/pheasant_rocket"
         }
       },
       {
         "when": "railgunner_satchel_pheasant",
         "model": {
           "type": "model",
-          "model": "cluck/egg"
+          "model": "railgunner/skins/ammo/pheasant_egg"
         }
       },
       {
@@ -1446,7 +1446,7 @@
         "when": "railgunner_clusterbuck_babychick",
         "model": {
           "type": "model",
-          "model": "cluck/clusterbuck"
+          "model": "railgunner/skins/ammo/babychick_clusterbuck"
         }
       },
       {
@@ -1460,14 +1460,14 @@
         "when": "railgunner_rocket_babychick",
         "model": {
           "type": "model",
-          "model": "cluck/rocket"
+          "model": "railgunner/skins/ammo/babychick_rocket"
         }
       },
       {
         "when": "railgunner_satchel_babychick",
         "model": {
           "type": "model",
-          "model": "cluck/egg"
+          "model": "railgunner/skins/ammo/babychick_egg"
         }
       },
       {
@@ -1779,21 +1779,30 @@
         }
       },
       {
-        "when": ["tinman_overload_stoomtooper", "tinman_overload_stoom_tooper"],
+        "when": [
+          "tinman_overload_stoomtooper",
+          "tinman_overload_stoom_tooper"
+        ],
         "model": {
           "type": "model",
           "model": "tinman/overload"
         }
       },
       {
-        "when": ["tinman_punch_stoomtooper", "tinman_punch_stoom_tooper"],
+        "when": [
+          "tinman_punch_stoomtooper",
+          "tinman_punch_stoom_tooper"
+        ],
         "model": {
           "type": "model",
           "model": "tinman/skins/tinman_stoomtooper/punch"
         }
       },
       {
-        "when": ["tinman_laser_stoomtooper", "tinman_laser_stoom_tooper"],
+        "when": [
+          "tinman_laser_stoomtooper",
+          "tinman_laser_stoom_tooper"
+        ],
         "model": {
           "type": "model",
           "model": "tinman/skins/tinman_stoomtooper/laser"
@@ -1807,10 +1816,24 @@
         }
       },
       {
+        "when": "botmon_botarang_ninja",
+        "model": {
+          "type": "model",
+          "model": "botmon/skins/ninja/star"
+        }
+      },
+      {
         "when": "botmon_botmobile_nightswing",
         "model": {
           "type": "model",
           "model": "botmon/skins/botmon_nightswing/wingmobile"
+        }
+      },
+      {
+        "when": "botmon_botmobile_ninja",
+        "model": {
+          "type": "model",
+          "model": "botmon/skins/ninja/kite"
         }
       },
       {
@@ -1821,10 +1844,24 @@
         }
       },
       {
+        "when": "botmon_grapple_ninja",
+        "model": {
+          "type": "model",
+          "model": "botmon/skins/ninja/rope"
+        }
+      },
+      {
         "when": "botmon_botbomb_nightswing",
         "model": {
           "type": "model",
           "model": "botmon/skins/botmon_nightswing/botbomb"
+        }
+      },
+      {
+        "when": "botmon_botbomb_ninja",
+        "model": {
+          "type": "model",
+          "model": "botmon/skins/ninja/bomb"
         }
       },
       {
@@ -2049,6 +2086,440 @@
         "model": {
           "type": "model",
           "model": "pug/pugmini"
+        }
+      },
+      {
+        "when": "greenhood_dragonhead_ronin",
+        "model": {
+          "type": "model",
+          "model": "greenhood/skins/greenhood_ronin/dragon_head"
+        }
+      },
+      {
+        "when": "greenhood_dragonbody_ronin",
+        "model": {
+          "type": "model",
+          "model": "greenhood/skins/greenhood_ronin/dragon_body"
+        }
+      },
+      {
+        "when": "greenhood_arrow_default",
+        "model": {
+          "type": "model",
+          "model": "greenhood/skins/arrows/default"
+        }
+      },
+      {
+        "when": "greenhood_arrow_masterskin",
+        "model": {
+          "type": "model",
+          "model": "greenhood/skins/arrows/default"
+        }
+      },
+      {
+        "when": "greenhood_arrow_bluehood",
+        "model": {
+          "type": "model",
+          "model": "greenhood/skins/arrows/bluehood"
+        }
+      },
+      {
+        "when": "greenhood_arrow_darkarcher",
+        "model": {
+          "type": "model",
+          "model": "greenhood/skins/arrows/darkarcher"
+        }
+      },
+      {
+        "when": "greenhood_arrow_hawkguy",
+        "model": {
+          "type": "model",
+          "model": "greenhood/skins/arrows/hawkguy"
+        }
+      },
+      {
+        "when": "greenhood_arrow_ronin",
+        "model": {
+          "type": "model",
+          "model": "greenhood/skins/arrows/ronin"
+        }
+      },
+      {
+        "when": "marauder_item_maul_unchained",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/horn_sabre"
+        }
+      },
+      {
+        "when": "marauder_item_goof",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/goof_saber"
+        }
+      },
+      {
+        "when": "marauder_item_kip",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/tide_hilt"
+        }
+      },
+      {
+        "when": "marauder_item_ragnos",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/ragnos_scepter"
+        }
+      },
+      {
+        "when": "marauder_item_anakin",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/anakin_sabre"
+        }
+      },
+      {
+        "when": "marauder_item_obi",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/obi_sabre"
+        }
+      },
+      {
+        "when": "marauder_item_grievance",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/grievance_sabre"
+        }
+      },
+      {
+        "when": "marauder_item_grievance_green",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/grievance_sabre_green"
+        }
+      },
+      {
+        "when": "marauder_item_windu",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/windu_sabre"
+        }
+      },
+      {
+        "when": "marauder_lightning_maul_unchained",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/maul_unchained_lightning"
+        }
+      },
+      {
+        "when": "marauder_lightning_goof",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_darth_hideous/lightning"
+        }
+      },
+      {
+        "when": "marauder_lightning_kip",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_jedi/lightning"
+        }
+      },
+      {
+        "when": "marauder_lightning_ragnos",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/ragnos_lightning"
+        }
+      },
+      {
+        "when": "marauder_lightning_anakin",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/anakin_lightning"
+        }
+      },
+      {
+        "when": "marauder_lightning_obi",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_darth_hideous/lightning"
+        }
+      },
+      {
+        "when": "marauder_lightning_grievance",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/marauder_darth_hideous/lightning"
+        }
+      },
+      {
+        "when": "marauder_lightning_windu",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/windu_lightning"
+        }
+      },
+      {
+        "when": "railgunner_clusterbuck_baldeagle",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/ammo/baldeagle_clusterbuck"
+        }
+      },
+      {
+        "when": "railgunner_clusterbuck_nightowl",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/ammo/nightowl_clusterbuck"
+        }
+      },
+      {
+        "when": "railgunner_clusterbuck_parrot",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/ammo/parrot_clusterbuck"
+        }
+      },
+      {
+        "when": "railgunner_clusterbuck_crow",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/ammo/crow_clusterbuck"
+        }
+      },
+      {
+        "when": "railgunner_item_baldeagle",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/eagle_item"
+        }
+      },
+      {
+        "when": "railgunner_item_nightowl",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/owl_item"
+        }
+      },
+      {
+        "when": "railgunner_item_parrot",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/parrot_item"
+        }
+      },
+      {
+        "when": "railgunner_item_crow",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/crow_item"
+        }
+      },
+      {
+        "when": "railgunner_rocket_baldeagle",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/ammo/baldeagle_rocket"
+        }
+      },
+      {
+        "when": "railgunner_rocket_nightowl",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/ammo/nightowl_rocket"
+        }
+      },
+      {
+        "when": "railgunner_rocket_parrot",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/ammo/parrot_rocket"
+        }
+      },
+      {
+        "when": "railgunner_rocket_crow",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/ammo/crow_rocket"
+        }
+      },
+      {
+        "when": "railgunner_satchel_baldeagle",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/eagle_egg"
+        }
+      },
+      {
+        "when": "railgunner_satchel_nightowl",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/owl_egg"
+        }
+      },
+      {
+        "when": "railgunner_satchel_parrot",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/parrot_bomb"
+        }
+      },
+      {
+        "when": "railgunner_satchel_crow",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/crow_flask"
+        }
+      },
+      {
+        "when": "sgt_shield_spartan",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/spartan_item"
+        }
+      },
+      {
+        "when": "sgt_shield_viking",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/viking_item"
+        }
+      },
+      {
+        "when": "sgt_dash_spartan",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/spartan_dash"
+        }
+      },
+      {
+        "when": "sgt_dash_viking",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/viking_dash"
+        }
+      },
+      {
+        "when": "skullfire_grenade_crimson",
+        "model": {
+          "type": "model",
+          "model": "skullfire/grenade"
+        }
+      },
+      {
+        "when": "skullfire_grenade_phantom",
+        "model": {
+          "type": "model",
+          "model": "skullfire/grenade"
+        }
+      },
+      {
+        "when": "bulk_car_fixit",
+        "model": {
+          "type": "model",
+          "model": "bulk/skins/fixit_car"
+        }
+      },
+      {
+        "when": "bulk_car_frank",
+        "model": {
+          "type": "model",
+          "model": "bulk/skins/frank_car"
+        }
+      },
+      {
+        "when": "shoop_laser_shoopzilla",
+        "model": {
+          "type": "model",
+          "model": "shoop/skins/shoopzilla_bolt"
+        }
+      },
+      {
+        "when": "shoop_rtl_shoopzilla",
+        "model": {
+          "type": "model",
+          "model": "shoop/skins/shoopzilla_bolt"
+        }
+      },
+      {
+        "when": "shoop_ult_shoopzilla",
+        "model": {
+          "type": "model",
+          "model": "shoop/skins/shoopzilla_ult"
+        }
+      },
+      {
+        "when": "cakemonster_cake_pinata",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/skins/cakemonster_pinata/sweet"
+        }
+      },
+      {
+        "when": "cakemonster_lolly_pinata",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/skins/cakemonster_pinata/lolly"
+        }
+      },
+      {
+        "when": "cakemonster_dash_pinata",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/skins/cakemonster_pinata/dash"
+        }
+      },
+      {
+        "when": "cakemonster_tnt_pinata",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/skins/cakemonster_pinata/star"
+        }
+      },
+      {
+        "when": "voidcrawler_dash_astronaut",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_astronaut/dash"
+        }
+      },
+      {
+        "when": "voidcrawler_dash_oni",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_oni/dash"
+        }
+      },
+      {
+        "when": "voidcrawler_dash_souldevourer",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_souldevourer/dash"
+        }
+      },
+      {
+        "when": "voidcrawler_dash_traffic",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_traffic/dash"
+        }
+      },
+      {
+        "when": "pug_bite_luchador",
+        "model": {
+          "type": "model",
+          "model": "pug/skins/pug_luchador/bite"
+        }
+      },
+      {
+        "when": "pug_mini_luchador",
+        "model": {
+          "type": "model",
+          "model": "pug/skins/pug_luchador/pugmini"
         }
       }
     ]

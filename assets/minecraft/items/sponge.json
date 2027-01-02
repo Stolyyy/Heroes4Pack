@@ -515,7 +515,14 @@
         "when": "pokita_head_masterskin",
         "model": {
           "type": "model",
-          "model": "pokita/chainsaw_man"
+          "model": "pokita/skins/sword_grave_head"
+        }
+      },
+      {
+        "when": "pokita_head_chef",
+        "model": {
+          "type": "model",
+          "model": "pokita/skins/chef_head"
         }
       },
       {
@@ -557,7 +564,7 @@
         "when": "punishgers_head_masterskin",
         "model": {
           "type": "model",
-          "model": "punishgers/head"
+          "model": "punishgers/skins/punishgers_winter/head"
         }
       },
       {
@@ -571,7 +578,7 @@
         "when": "railgunner_head_masterskin",
         "model": {
           "type": "model",
-          "model": "cluck/soldier"
+          "model": "railgunner/skins/soldier_head"
         }
       },
       {
@@ -1394,7 +1401,10 @@
         }
       },
       {
-        "when": ["tinman_head_stoomtooper", "tinman_head_stoom_tooper"],
+        "when": [
+          "tinman_head_stoomtooper",
+          "tinman_head_stoom_tooper"
+        ],
         "model": {
           "type": "model",
           "model": "tinman/skins/tinman_stoomtooper/head_blue"
@@ -1405,6 +1415,13 @@
         "model": {
           "type": "model",
           "model": "botmon/skins/botmon_nightswing/head"
+        }
+      },
+      {
+        "when": "botmon_head_ninja",
+        "model": {
+          "type": "model",
+          "model": "botmon/skins/ninja/head"
         }
       },
       {
@@ -1559,6 +1576,209 @@
         "model": {
           "type": "model",
           "model": "pug/princess"
+        }
+      },
+      {
+        "when": "greenhood_head_ronin",
+        "model": {
+          "type": "model",
+          "model": "greenhood/skins/greenhood_ronin/head"
+        }
+      },
+      {
+        "when": "marauder_head_maul_unchained",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/maul_unchained_head"
+        }
+      },
+      {
+        "when": "marauder_head_goof",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/goof_head"
+        }
+      },
+      {
+        "when": "marauder_head_kip",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/kip_head"
+        }
+      },
+      {
+        "when": "marauder_head_ragnos",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/ragnos_head"
+        }
+      },
+      {
+        "when": "marauder_head_anakin",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/anakin_head"
+        }
+      },
+      {
+        "when": "marauder_head_obi",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/obi_head"
+        }
+      },
+      {
+        "when": "marauder_head_grievance",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/grievance_head"
+        }
+      },
+      {
+        "when": "marauder_head_windu",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/windu_head"
+        }
+      },
+      {
+        "when": "railgunner_head_baldeagle",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/eagle_head"
+        }
+      },
+      {
+        "when": "railgunner_head_nightowl",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/owl_head"
+        }
+      },
+      {
+        "when": "railgunner_head_parrot",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/parrot_head"
+        }
+      },
+      {
+        "when": "railgunner_head_crow",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/crow_head"
+        }
+      },
+      {
+        "when": "sgt_head_spartan",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/spartan_head"
+        }
+      },
+      {
+        "when": "sgt_head_viking",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/viking_head"
+        }
+      },
+      {
+        "when": "skullfire_head_crimson",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/crimson_head"
+        }
+      },
+      {
+        "when": "skullfire_head_phantom",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/phantom_head"
+        }
+      },
+      {
+        "when": "bulk_head_fixit",
+        "model": {
+          "type": "model",
+          "model": "bulk/skins/fixit_head"
+        }
+      },
+      {
+        "when": "bulk_head_frank",
+        "model": {
+          "type": "model",
+          "model": "bulk/skins/frank_head"
+        }
+      },
+      {
+        "when": "shoop_head_shoopzilla",
+        "model": {
+          "type": "model",
+          "model": "shoop/skins/shoopzilla_head"
+        }
+      },
+      {
+        "when": "cakemonster_head_pinata",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/skins/cakemonster_pinata/head"
+        }
+      },
+      {
+        "when": "voidcrawler_head_astronaut",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_astronaut/head"
+        }
+      },
+      {
+        "when": "voidcrawler_head_oni",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_oni/head"
+        }
+      },
+      {
+        "when": "voidcrawler_head_souldevourer",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_souldevourer/head"
+        }
+      },
+      {
+        "when": "voidcrawler_head_traffic",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_traffic/head"
+        }
+      },
+      {
+        "when": "head_sato_default",
+        "model": {
+          "type": "model",
+          "model": "gojo/head"
+        }
+      },
+      {
+        "when": "pug_head_luchador",
+        "model": {
+          "type": "model",
+          "model": "pug/skins/pug_luchador/head"
+        }
+      },
+      {
+        "when": "pug_basher_luchador",
+        "model": {
+          "type": "model",
+          "model": "pug/skins/pug_luchador/basher"
+        }
+      },
+      {
+        "when": "pug_princess_luchador",
+        "model": {
+          "type": "model",
+          "model": "pug/skins/pug_luchador/princess"
         }
       }
     ]

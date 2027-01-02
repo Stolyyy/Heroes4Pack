@@ -818,7 +818,7 @@
         "when": "pokita_item_masterskin",
         "model": {
           "type": "model",
-          "model": "pokita/chainsaw"
+          "model": "pokita/skins/sword_grave_katana"
         }
       },
       {
@@ -902,7 +902,7 @@
         "when": "punishgers_item_masterskin",
         "model": {
           "type": "model",
-          "model": "punishgers/rifle"
+          "model": "punishgers/skins/punishgers_winter/uzi"
         }
       },
       {
@@ -965,7 +965,7 @@
         "when": "railgunner_item_masterskin",
         "model": {
           "type": "model",
-          "model": "cluck/mosin"
+          "model": "railgunner/skins/soldier_item"
         }
       },
       {
@@ -1518,7 +1518,7 @@
         "when": "skullfire_item_cosmic",
         "model": {
           "type": "model",
-          "model": "skullfire/skullfiredeagle"
+          "model": "skullfire/skins/cosmic_starcage"
         }
       },
       {
@@ -1935,6 +1935,13 @@
         }
       },
       {
+        "when": "pokita_item_chef",
+        "model": {
+          "type": "model",
+          "model": "pokita/skins/chef_butter_knife"
+        }
+      },
+      {
         "when": "skullfire_item_rider",
         "model": {
           "type": "model",
@@ -1991,7 +1998,10 @@
         }
       },
       {
-        "when": ["tinman_item_stoomtooper", "tinman_item_stoom_tooper"],
+        "when": [
+          "tinman_item_stoomtooper",
+          "tinman_item_stoom_tooper"
+        ],
         "model": {
           "type": "model",
           "model": "tinman/skins/tinman_stoomtooper/blaster"
@@ -2002,6 +2012,13 @@
         "model": {
           "type": "model",
           "model": "botmon/skins/botmon_nightswing/birdarang_item"
+        }
+      },
+      {
+        "when": "botmon_item_ninja",
+        "model": {
+          "type": "model",
+          "model": "botmon/skins/ninja/star_hand"
         }
       },
       {
@@ -2142,6 +2159,251 @@
         "model": {
           "type": "model",
           "model": "pug/skins/ghosthound_fist"
+        }
+      },
+      {
+        "when": "marauder_item_maul_unchained",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/horn_sabre"
+        }
+      },
+      {
+        "when": "marauder_item_goof",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/goof_saber"
+        }
+      },
+      {
+        "when": "marauder_item_kip",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/tide_hilt"
+        }
+      },
+      {
+        "when": "marauder_item_ragnos",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/ragnos_scepter"
+        }
+      },
+      {
+        "when": "marauder_item_anakin",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/anakin_sabre"
+        }
+      },
+      {
+        "when": "marauder_item_obi",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/obi_sabre"
+        }
+      },
+      {
+        "when": "marauder_item_grievance",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/grievance_sabre"
+        }
+      },
+      {
+        "when": "marauder_item_grievance_green",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/grievance_sabre_green"
+        }
+      },
+      {
+        "when": "marauder_item_windu",
+        "model": {
+          "type": "model",
+          "model": "marauder/skins/windu_sabre"
+        }
+      },
+      {
+        "when": "railgunner_item_baldeagle",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/eagle_item"
+        }
+      },
+      {
+        "when": "railgunner_item_nightowl",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/owl_item"
+        }
+      },
+      {
+        "when": "railgunner_item_parrot",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/parrot_item"
+        }
+      },
+      {
+        "when": "railgunner_item_crow",
+        "model": {
+          "type": "model",
+          "model": "railgunner/skins/crow_item"
+        }
+      },
+      {
+        "when": "railgunner_grenadelauncher_baldeagle",
+        "model": {
+          "type": "model",
+          "model": "cluck/grenade_launcher"
+        }
+      },
+      {
+        "when": "railgunner_grenadelauncher_nightowl",
+        "model": {
+          "type": "model",
+          "model": "cluck/grenade_launcher"
+        }
+      },
+      {
+        "when": "railgunner_grenadelauncher_parrot",
+        "model": {
+          "type": "model",
+          "model": "cluck/grenade_launcher"
+        }
+      },
+      {
+        "when": "railgunner_grenadelauncher_crow",
+        "model": {
+          "type": "model",
+          "model": "cluck/grenade_launcher"
+        }
+      },
+      {
+        "when": "sgt_item_spartan",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/spartan_item"
+        }
+      },
+      {
+        "when": "sgt_item_viking",
+        "model": {
+          "type": "model",
+          "model": "sgt/skins/viking_item"
+        }
+      },
+      {
+        "when": "skullfire_item_crimson",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/crimson_raygun"
+        }
+      },
+      {
+        "when": "skullfire_item_crimson_ult",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/crimson_raygun_ult"
+        }
+      },
+      {
+        "when": "skullfire_item_phantom",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/phantom_revolver"
+        }
+      },
+      {
+        "when": "skullfire_item_phantom_ult",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/phantom_revolver_ult"
+        }
+      },
+      {
+        "when": "skullfire_item_cosmic_ult",
+        "model": {
+          "type": "model",
+          "model": "skullfire/skins/cosmic_starcage_nova"
+        }
+      },
+      {
+        "when": "bulk_item_fixit",
+        "model": {
+          "type": "model",
+          "model": "bulk/skins/fixit_item"
+        }
+      },
+      {
+        "when": "bulk_item_frank",
+        "model": {
+          "type": "model",
+          "model": "bulk/skins/frank_item"
+        }
+      },
+      {
+        "when": "shoop_item_shoopzilla",
+        "model": {
+          "type": "model",
+          "model": "shoop/skins/shoopzilla_train"
+        }
+      },
+      {
+        "when": "cakemonster_item_pinata",
+        "model": {
+          "type": "model",
+          "model": "cakemonster/skins/cakemonster_pinata/stick"
+        }
+      },
+      {
+        "when": "voidcrawler_item_astronaut",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_astronaut/sword"
+        }
+      },
+      {
+        "when": "voidcrawler_item_oni",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_oni/katana"
+        }
+      },
+      {
+        "when": "voidcrawler_item_souldevourer",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_souldevourer/soul_devourer"
+        }
+      },
+      {
+        "when": "voidcrawler_item_traffic",
+        "model": {
+          "type": "model",
+          "model": "voidcrawler/skins/voidcrawler_traffic/stop_sign"
+        }
+      },
+      {
+        "when": "pug_item_luchador",
+        "model": {
+          "type": "model",
+          "model": "pug/skins/pug_luchador/fist"
+        }
+      },
+      {
+        "when": "redpool_item_ultimate_redpool",
+        "model": {
+          "type": "model",
+          "model": "deadpool/deagle"
+        }
+      },
+      {
+        "when": "redpool_itemdown_ultimate_redpool",
+        "model": {
+          "type": "model",
+          "model": "deadpool/deagle_down"
         }
       }
     ]
