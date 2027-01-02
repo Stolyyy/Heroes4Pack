@@ -251,6 +251,7 @@ class Quad:
     tintindex: Optional[int]
     cullface: Optional[str]
     shade: bool
+    light: int            # light_emission, 0-15
     # Canonical (A, B) -> (u, v) mapping:
     # When rot in (0, 180):  A maps to u (ta1..ta2), B maps to v (tb1..tb2)
     # When rot in (90, 270): A maps to v (ta1..ta2), B maps to u (tb1..tb2)
@@ -307,13 +308,13 @@ class Quad:
             a1=na1, a2=na2, b1=nb1, b2=nb2,
             texture=self.texture, resolved_tex=self.resolved_tex,
             rot=self.rot, tintindex=self.tintindex, cullface=self.cullface,
-            shade=self.shade, ta1=nta1, ta2=nta2, tb1=ntb1, tb2=ntb2,
+            shade=self.shade, light=self.light, ta1=nta1, ta2=nta2, tb1=ntb1, tb2=ntb2,
         )
 
     @staticmethod
     def from_mc_face(
         direction: str, fr: List[float], to: List[float],
-        fd: dict, textures: dict, tex_store: TextureStore, shade: bool,
+        fd: dict, textures: dict, tex_store: TextureStore, shade: bool, light: int,
     ) -> Optional["Quad"]:
         n_ax, n_max, _, a_ax, b_ax, a_ltr, b_ttb = FACE_SPEC[direction]
         plane = to[n_ax] if n_max else fr[n_ax]
@@ -343,7 +344,7 @@ class Quad:
             direction=direction, plane=plane, a1=a1, a2=a2, b1=b1, b2=b2,
             texture=tref, resolved_tex=rtex, rot=rot,
             tintindex=fd.get("tintindex"), cullface=fd.get("cullface"),
-            shade=shade, ta1=ta1, ta2=ta2, tb1=tb1, tb2=tb2,
+            shade=shade, light=light, ta1=ta1, ta2=ta2, tb1=tb1, tb2=tb2,
         )
 
 
@@ -412,7 +413,7 @@ def can_merge_a(q1: Quad, q2: Quad, tex_store: TextureStore) -> Optional[Quad]:
                     a1=q1.a1, a2=q2.a2, b1=q1.b1, b2=q1.b2,
                     texture=q1.texture, resolved_tex=q1.resolved_tex,
                     rot=q1.rot, tintindex=q1.tintindex, cullface=q1.cullface,
-                    shade=q1.shade, ta1=q1.ta1, ta2=q2.ta2, tb1=q1.tb1, tb2=q1.tb2,
+                    shade=q1.shade, light=q1.light, ta1=q1.ta1, ta2=q2.ta2, tb1=q1.tb1, tb2=q1.tb2,
                 )
 
     # Case 2: Touching OR slightly overlapping along A, with identical constant-color UV strip along A
@@ -424,7 +425,7 @@ def can_merge_a(q1: Quad, q2: Quad, tex_store: TextureStore) -> Optional[Quad]:
                     a1=q1.a1, a2=max(q1.a2, q2.a2), b1=q1.b1, b2=q1.b2,
                     texture=q1.texture, resolved_tex=q1.resolved_tex,
                     rot=q1.rot, tintindex=q1.tintindex, cullface=q1.cullface,
-                    shade=q1.shade, ta1=q1.ta1, ta2=q1.ta2, tb1=q1.tb1, tb2=q1.tb2,
+                    shade=q1.shade, light=q1.light, ta1=q1.ta1, ta2=q1.ta2, tb1=q1.tb1, tb2=q1.tb2,
                 )
     return None
 
@@ -452,7 +453,7 @@ def can_merge_b(q1: Quad, q2: Quad, tex_store: TextureStore) -> Optional[Quad]:
                     a1=q1.a1, a2=q1.a2, b1=q1.b1, b2=q2.b2,
                     texture=q1.texture, resolved_tex=q1.resolved_tex,
                     rot=q1.rot, tintindex=q1.tintindex, cullface=q1.cullface,
-                    shade=q1.shade, ta1=q1.ta1, ta2=q1.ta2, tb1=q1.tb1, tb2=q2.tb2,
+                    shade=q1.shade, light=q1.light, ta1=q1.ta1, ta2=q1.ta2, tb1=q1.tb1, tb2=q2.tb2,
                 )
 
     # Case 2: Touching OR slightly overlapping along B, with identical constant-color UV strip along B
@@ -464,7 +465,7 @@ def can_merge_b(q1: Quad, q2: Quad, tex_store: TextureStore) -> Optional[Quad]:
                     a1=q1.a1, a2=q1.a2, b1=q1.b1, b2=max(q1.b2, q2.b2),
                     texture=q1.texture, resolved_tex=q1.resolved_tex,
                     rot=q1.rot, tintindex=q1.tintindex, cullface=q1.cullface,
-                    shade=q1.shade, ta1=q1.ta1, ta2=q1.ta2, tb1=q1.tb1, tb2=q1.tb2,
+                    shade=q1.shade, light=q1.light, ta1=q1.ta1, ta2=q1.ta2, tb1=q1.tb1, tb2=q1.tb2,
                 )
     return None
 
@@ -552,10 +553,10 @@ def pack_quads_to_elements(quads: List[Quad]) -> List[dict]:
     """
     Pack merged quads into Minecraft elements.
     Pairs opposite faces (north+south, west+east, down+up) that share identical
-    2D bounds and shade into a single non-zero cuboid element where possible;
+    2D bounds, shade and light_emission into a single non-zero cuboid element where possible;
     remaining quads become clean 0-thickness plane elements.
     """
-    # Group by (normal_axis, shade, qa1, qa2, qb1, qb2)
+    # Group by (normal_axis, shade, light, qa1, qa2, qb1, qb2)
     opp_pairs = {
         "north": ("south", 2, False),
         "south": ("north", 2, True),
@@ -569,7 +570,7 @@ def pack_quads_to_elements(quads: List[Quad]) -> List[dict]:
 
     for q in quads:
         _, n_ax, is_pos = opp_pairs[q.direction]
-        key = (n_ax, q.shade, quant(q.a1), quant(q.a2), quant(q.b1), quant(q.b2))
+        key = (n_ax, q.shade, q.light, quant(q.a1), quant(q.a2), quant(q.b1), quant(q.b2))
         if is_pos:
             pos_by_key[key].append(q)
         else:
@@ -579,7 +580,7 @@ def pack_quads_to_elements(quads: List[Quad]) -> List[dict]:
     all_keys = set(neg_by_key.keys()) | set(pos_by_key.keys())
 
     def make_elem(n_ax: int, n1: float, n2: float, a_ax: int, a1: float, a2: float,
-                  b_ax: int, b1: float, b2: float, shade: bool, faces: dict) -> dict:
+                  b_ax: int, b1: float, b2: float, shade: bool, light: int, faces: dict) -> dict:
         fr = [0.0, 0.0, 0.0]
         to = [0.0, 0.0, 0.0]
         fr[n_ax], to[n_ax] = fmt_num(n1), fmt_num(n2)
@@ -588,11 +589,13 @@ def pack_quads_to_elements(quads: List[Quad]) -> List[dict]:
         el: dict = {"from": fr, "to": to}
         if not shade:
             el["shade"] = False
+        if light:
+            el["light_emission"] = light
         el["faces"] = faces
         return el
 
     for key in sorted(all_keys):
-        n_ax, shade, _, _, _, _ = key
+        n_ax, shade, light, _, _, _, _ = key
         negs = sorted(neg_by_key.get(key, []), key=lambda q: q.plane)
         poss = sorted(pos_by_key.get(key, []), key=lambda q: q.plane)
 
@@ -616,17 +619,17 @@ def pack_quads_to_elements(quads: List[Quad]) -> List[dict]:
                     nq.direction: quad_to_face_dict(nq),
                     pq.direction: quad_to_face_dict(pq),
                 }
-                elements.append(make_elem(n_ax, p_lo, p_hi, a_ax, nq.a1, nq.a2, b_ax, nq.b1, nq.b2, shade, faces))
+                elements.append(make_elem(n_ax, p_lo, p_hi, a_ax, nq.a1, nq.a2, b_ax, nq.b1, nq.b2, shade, light, faces))
             else:
                 faces = {nq.direction: quad_to_face_dict(nq)}
-                elements.append(make_elem(n_ax, nq.plane, nq.plane, a_ax, nq.a1, nq.a2, b_ax, nq.b1, nq.b2, shade, faces))
+                elements.append(make_elem(n_ax, nq.plane, nq.plane, a_ax, nq.a1, nq.a2, b_ax, nq.b1, nq.b2, shade, light, faces))
 
         for j, pq in enumerate(poss):
             if j in used_pos:
                 continue
             _, _, _, a_ax, b_ax, _, _ = FACE_SPEC[pq.direction]
             faces = {pq.direction: quad_to_face_dict(pq)}
-            elements.append(make_elem(n_ax, pq.plane, pq.plane, a_ax, pq.a1, pq.a2, b_ax, pq.b1, pq.b2, shade, faces))
+            elements.append(make_elem(n_ax, pq.plane, pq.plane, a_ax, pq.a1, pq.a2, b_ax, pq.b1, pq.b2, shade, light, faces))
 
     return elements
 
@@ -639,7 +642,8 @@ def extract_model_geometry(model: dict, tex_store: TextureStore):
 
     for idx, el in enumerate(model.get("elements", [])):
         rot = el.get("rotation")
-        if rot and abs(float(rot.get("angle", 0))) > 1e-6:
+        # Single-axis form is {"angle", "axis"}; multi-axis form is {"x", "y", "z"}.
+        if rot and any(abs(float(rot.get(k, 0))) > 1e-6 for k in ("angle", "x", "y", "z")):
             rotated_elems.append(el)
             continue
         fr = [float(x) for x in el["from"]]
@@ -692,7 +696,7 @@ def clip_faces(aa_elems, occluders, textures: dict, tex_store: TextureStore) -> 
         for d, fd in el.get("faces", {}).items():
             if d not in FACE_SPEC:
                 continue
-            q = Quad.from_mc_face(d, fr, to, fd, textures, tex_store, shade)
+            q = Quad.from_mc_face(d, fr, to, fd, textures, tex_store, shade, int(el.get("light_emission", 0)))
             if q is None:
                 continue
             n_ax, _, sign, a_ax, b_ax, _, _ = FACE_SPEC[d]
@@ -745,7 +749,7 @@ def optimize_model(model: dict, tex_store: TextureStore) -> Tuple[dict, List[Qua
     # Group visible quads by coplanar merge key
     groups: Dict[Tuple, List[Quad]] = defaultdict(list)
     for q in visible_quads:
-        key = (q.direction, quant(q.plane), q.texture, q.rot, q.tintindex, q.cullface, q.shade)
+        key = (q.direction, quant(q.plane), q.texture, q.rot, q.tintindex, q.cullface, q.shade, q.light)
         groups[key].append(q)
 
     merged_quads: List[Quad] = []
@@ -780,7 +784,7 @@ def verify_equivalence(
     Bidirectional pixel-exact verification:
       1. Every original visible quad's center (and 2x2 sub-samples for large quads)
          must be covered by a coplanar quad in opt_model with identical direction,
-         texture, shade, tintindex, cullface, AND identical sampled RGBA pixel!
+         texture, shade, light_emission, tintindex, cullface, AND identical sampled RGBA pixel!
       2. Re-extracting all axis-aligned quads from opt_model, every opt quad's
          sampled points must be covered by visible_orig_quads with identical RGBA!
       3. All output coordinates must remain within original model bounds.
@@ -791,7 +795,7 @@ def verify_equivalence(
     opt_quads: List[Quad] = []
     for _, el, fr, to, shade in opt_aa:
         for d, fd in el.get("faces", {}).items():
-            q = Quad.from_mc_face(d, fr, to, fd, textures, tex_store, shade)
+            q = Quad.from_mc_face(d, fr, to, fd, textures, tex_store, shade, int(el.get("light_emission", 0)))
             if q is not None:
                 opt_quads.append(q)
 
@@ -816,7 +820,7 @@ def verify_equivalence(
             if abs(c.plane - q.plane) > 1e-3:
                 continue
             if c.a1 - EPS <= a <= c.a2 + EPS and c.b1 - EPS <= b <= c.b2 + EPS:
-                if c.texture != q.texture or c.shade != q.shade or c.tintindex != q.tintindex or c.cullface != q.cullface:
+                if c.texture != q.texture or c.shade != q.shade or c.light != q.light or c.tintindex != q.tintindex or c.cullface != q.cullface:
                     continue
                 cu, cv = c.sample_uv(a, b)
                 if rgba is None:
